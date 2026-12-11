@@ -1,0 +1,7 @@
+export const reminderDefaults={enabled:false,breakfast:{enabled:false,time:'07:00'},lunch:{enabled:false,time:'12:00'},dinner:{enabled:false,time:'18:00'},snack:{enabled:false,time:'15:00'},plan:{enabled:false,time:'19:00'},grocery:{enabled:false,time:'17:00',date:''}};
+export const reminderNames=['breakfast','lunch','dinner','snack','plan','grocery'];
+export function normalizeReminders(value){const result={...reminderDefaults,enabled:value?.enabled===true};for(const name of reminderNames){const item=value?.[name];result[name]={...reminderDefaults[name],...(item&&typeof item==='object'?item:{}),enabled:item?.enabled===true};}return result;}
+export function reminderRequests(value,now=new Date()){
+  const config=normalizeReminders(value);if(!config.enabled)return [];
+  return reminderNames.filter(name=>config[name].enabled).map(name=>{const item=config[name];if(typeof item.time!=='string'||!/^([01]\d|2[0-3]):[0-5]\d$/.test(item.time))throw new Error(`Enter a valid time for ${name} (HH:MM).`);const [hour,minute]=item.time.split(':').map(Number);let date=null;if(name==='grocery'){if(typeof item.date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(item.date))throw new Error('Enter a grocery date as YYYY-MM-DD.');const [year,month,day]=item.date.split('-').map(Number);date=new Date(year,month-1,day,hour,minute);if(date.getFullYear()!==year||date.getMonth()!==month-1||date.getDate()!==day||date<=now)throw new Error('Choose a valid future grocery date and time.');}return {name,hour,minute,date};});
+}

@@ -1,0 +1,21 @@
+{
+  "allergen_source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+  "taxonomy_english_groups": 27,
+  "taxonomy_terms": 149,
+  "source_checked_specific_additions": 26,
+  "catalog_foods": 51,
+  "recipe_rows_downloaded": 141,
+  "recipe_rows_activated": 62,
+  "recipe_source": "https://huggingface.co/datasets/joackimagno/filtered-filipino-recipes",
+  "recipe_license_status": "not declared in downloaded metadata",
+  "sha256": {
+    "filipino-files.json": "a5a5b0e69a3cb7ee752f39c2b95da363177dbbac424eb463d5a0b6115832ae91",
+    "filipino-metadata.json": "779c6660a96671b8f78ee414387d7d839e1953a8d035d8e874f18cd12e7ce2d7",
+    "filtered_data.csv": "196b2698bbb5c914a2ba1421729fc56567867db1d0fef62e9e1539b860774293",
+    "off-allergens.txt": "9cbd6203cbd9287c2902330192aa36d10f3aa8080c7f6be407babc6db8b2b053",
+    "off-LICENSE.txt": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+    "off-README.md": "f4d07405a08ef69d8f49a7acc6f5cd9cb18f44c5949bc8a0c13d128b8885de9f"
+  },
+  "recipe_rows_pending": 79,
+  "recipe_activation_scope": "Normalized factual subset; original instructions/descriptions excluded; project demonstration prices"
+}

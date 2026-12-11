@@ -1,0 +1,117 @@
+{
+  "tool": "Built-in image_gen",
+  "images": [
+    {
+      "id": "b16",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Tomato garlic rice bowl, made with white rice, red cooked tomato chunks, garlic, a little oil. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "b17",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Malunggay rice porridge, made with soft white rice porridge, green moringa leaves, ginger, onion. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "b18",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Squash corn breakfast rice, made with white rice, orange squash cubes, yellow corn, a little oil. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "b19",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Mung bean tomato porridge, made with rice porridge, cooked green mung beans, red tomato, onion. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "b21",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Papaya ginger rice soup, made with white rice soup, pale green cooked unripe papaya slices, ginger, onion. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "b22",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: String bean corn breakfast bowl, made with white rice, chopped green string beans, yellow corn, garlic. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "l16",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Mung bean malunggay rice, made with white rice beside cooked green mung beans with moringa leaves, onion and garlic. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "l17",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Tomato squash rice stew, made with white rice beside orange squash and red tomato stew with onion. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "l18",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Tofu corn rice bowl, made with white rice, white tofu cubes, yellow corn, red tomato, garlic. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "l19",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Chicken malunggay rice soup, made with white rice soup, cooked chicken pieces, green moringa leaves, ginger, onion. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "l20",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Egg string bean rice, made with white rice with cooked egg, chopped green string beans, red tomato. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "l21",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Papaya mung bean rice, made with white rice beside cooked mung beans and pale green unripe papaya chunks, onion and garlic. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "l22",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Corn malunggay rice bowl, made with white rice, yellow corn kernels, green moringa leaves, onion. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "d16",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: String bean tomato rice, made with white rice with chopped green string beans, red tomato, garlic. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "d17",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Squash malunggay rice soup, made with white rice soup, orange squash cubes, green moringa leaves, onion. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "d18",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Tofu papaya rice bowl, made with white rice, white tofu cubes, cooked pale green unripe papaya, garlic. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "d19",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Corn mung bean rice stew, made with white rice beside thick cooked green mung bean stew with yellow corn, red tomato, onion. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "d20",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Chicken string bean rice, made with white rice with cooked chicken pieces, chopped green string beans, garlic. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "d21",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Egg malunggay rice, made with white rice, cooked egg pieces, green moringa leaves, red tomato. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "d22",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Sweet potato mung bean stew, made with orange sweet potato chunks, cooked green mung beans, orange squash, onion, no rice. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "s16",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Tomato snack cup, made with only fresh chopped ripe red tomatoes in a small white bowl, no toppings. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "s17",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Steamed squash bites, made with only steamed orange squash chunks in a small white bowl. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "s18",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Steamed string bean snack, made with only steamed green string beans cut into bite sized lengths in a small white bowl. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "s19",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Corn tomato snack cup, made with only cooked yellow corn kernels and fresh chopped red tomato in a small white bowl. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "s20",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Sweet potato squash snack, made with only steamed sweet potato and squash chunks in a small white bowl. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "s21",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Mung bean tomato snack, made with cooked green mung beans, red tomato, a little onion, in a small white bowl, no rice. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "s22",
+      "prompt": "Use case: photorealistic-natural. Asset: square thumbnail for Filipino mobile meal planner. Subject: Steamed squash and beans, made with only orange steamed squash chunks and green string beans in a small white bowl. A modest home-cooked single serving, entire white ceramic bowl centered and occupying 85 percent of frame, warm neutral tabletop, three-quarter overhead view, soft natural daylight, realistic appetizing food photography. Show only listed food components; no unlisted garnishes, sauces, meat, nuts or extra side dishes. No writing, watermark, logo, people, hands, collage or labels. Illustrative recipe photo, consistent clean catalog style."
+    },
+    {
+      "id": "b20",
+      "prompt": "Square realistic food thumbnail: sweet potato chunks with malunggay leaves, garlic and oil in a centered white bowl, warm neutral tabletop, natural light, three-quarter overhead view; no rice, meat, text or extra ingredients."
+    }
+  ]
+}

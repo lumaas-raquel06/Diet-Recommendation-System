@@ -1,0 +1,7 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const {readFile}=require('node:fs/promises');
+const path=require('node:path');
+async function rules(){const source=await readFile(path.join(__dirname,'../frontend/src/services/reminderRules.js'),'utf8');return import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));}
+test('reminders are off by default and enabled daily reminders use selected times',async()=>{const {normalizeReminders,reminderRequests}=await rules();const value=normalizeReminders(null);assert.deepEqual(reminderRequests(value),[]);value.enabled=true;value.breakfast={enabled:true,time:'08:15'};assert.deepEqual(reminderRequests(value),[{name:'breakfast',hour:8,minute:15,date:null}]);});
+test('invalid times and past or invalid grocery dates cannot be scheduled',async()=>{const {normalizeReminders,reminderRequests}=await rules();const value=normalizeReminders(null);value.enabled=true;value.lunch={enabled:true,time:'25:00'};assert.throws(()=>reminderRequests(value),/valid time/);value.lunch.enabled=false;value.grocery={enabled:true,time:'12:00',date:'2025-02-30'};assert.throws(()=>reminderRequests(value,new Date(2025,0,1)),/valid future/);value.grocery.date='2024-01-01';assert.throws(()=>reminderRequests(value,new Date(2025,0,1)),/valid future/);value.grocery.date='2026-01-01';assert.equal(reminderRequests(value,new Date(2025,0,1))[0].date.getDate(),1);});

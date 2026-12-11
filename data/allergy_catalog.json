@@ -1,0 +1,467 @@
+{
+  "description": "Project catalog with source-checked Open Food Facts additions; see docs/dataset-import.md.",
+  "items": [
+    {
+      "id": "peanuts",
+      "label": "Peanut",
+      "category": "Peanuts",
+      "aliases": [
+        "mani",
+        "peanut"
+      ]
+    },
+    {
+      "id": "eggs",
+      "label": "Egg",
+      "category": "Eggs",
+      "aliases": [
+        "egg",
+        "itlog"
+      ]
+    },
+    {
+      "id": "milk",
+      "label": "Milk",
+      "category": "Milk",
+      "aliases": [
+        "gatas",
+        "dairy"
+      ]
+    },
+    {
+      "id": "soy",
+      "label": "Soybean",
+      "category": "Soy",
+      "aliases": [
+        "soya",
+        "soybean",
+        "soybeans"
+      ]
+    },
+    {
+      "id": "wheat",
+      "label": "Wheat",
+      "category": "Wheat",
+      "aliases": [
+        "trigo",
+        "flour"
+      ]
+    },
+    {
+      "id": "sesame",
+      "label": "Sesame seed",
+      "category": "Sesame",
+      "aliases": [
+        "linga",
+        "sesame"
+      ]
+    },
+    {
+      "id": "shrimp",
+      "label": "Shrimp",
+      "category": "Crustaceans",
+      "aliases": [
+        "hipon",
+        "pasayan",
+        "prawn"
+      ]
+    },
+    {
+      "id": "crab",
+      "label": "Crab",
+      "category": "Crustaceans",
+      "aliases": [
+        "alimango",
+        "alimasag"
+      ]
+    },
+    {
+      "id": "lobster",
+      "label": "Lobster",
+      "category": "Crustaceans",
+      "aliases": []
+    },
+    {
+      "id": "squid",
+      "label": "Squid",
+      "category": "Molluscs",
+      "aliases": [
+        "pusit",
+        "nokos"
+      ]
+    },
+    {
+      "id": "oyster",
+      "label": "Oyster",
+      "category": "Molluscs",
+      "aliases": [
+        "talaba"
+      ]
+    },
+    {
+      "id": "mussel",
+      "label": "Mussel",
+      "category": "Molluscs",
+      "aliases": [
+        "tahong"
+      ]
+    },
+    {
+      "id": "clam",
+      "label": "Clam",
+      "category": "Molluscs",
+      "aliases": [
+        "halaan"
+      ]
+    },
+    {
+      "id": "almond",
+      "label": "Almond",
+      "category": "Tree nuts",
+      "aliases": [
+        "almonds"
+      ]
+    },
+    {
+      "id": "cashew",
+      "label": "Cashew",
+      "category": "Tree nuts",
+      "aliases": [
+        "kasoy",
+        "cashews"
+      ]
+    },
+    {
+      "id": "walnut",
+      "label": "Walnut",
+      "category": "Tree nuts",
+      "aliases": [
+        "walnuts"
+      ]
+    },
+    {
+      "id": "hazelnut",
+      "label": "Hazelnut",
+      "category": "Tree nuts",
+      "aliases": [
+        "hazelnuts"
+      ]
+    },
+    {
+      "id": "pecan",
+      "label": "Pecan",
+      "category": "Tree nuts",
+      "aliases": [
+        "pecans"
+      ]
+    },
+    {
+      "id": "pistachio",
+      "label": "Pistachio",
+      "category": "Tree nuts",
+      "aliases": [
+        "pistachios"
+      ]
+    },
+    {
+      "id": "brazil_nut",
+      "label": "Brazil nut",
+      "category": "Tree nuts",
+      "aliases": []
+    },
+    {
+      "id": "macadamia",
+      "label": "Macadamia",
+      "category": "Tree nuts",
+      "aliases": []
+    },
+    {
+      "id": "tilapia",
+      "label": "Tilapia",
+      "category": "Fish",
+      "aliases": []
+    },
+    {
+      "id": "milkfish",
+      "label": "Milkfish",
+      "category": "Fish",
+      "aliases": [
+        "bangus"
+      ]
+    },
+    {
+      "id": "tuna",
+      "label": "Tuna",
+      "category": "Fish",
+      "aliases": [
+        "tambakol"
+      ]
+    },
+    {
+      "id": "salmon",
+      "label": "Salmon",
+      "category": "Fish",
+      "aliases": []
+    },
+    {
+      "id": "crayfish",
+      "label": "Crayfish",
+      "category": "Crustaceans",
+      "aliases": [],
+      "parent": "crustacean_shellfish",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "crayfish",
+      "source_category": "crustaceans"
+    },
+    {
+      "id": "cuttlefish",
+      "label": "Cuttlefish",
+      "category": "Molluscs",
+      "aliases": [],
+      "parent": "molluscs",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "cuttlefish",
+      "source_category": "molluscs"
+    },
+    {
+      "id": "scallop",
+      "label": "Scallop",
+      "category": "Molluscs",
+      "aliases": [],
+      "parent": "molluscs",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "scallop",
+      "source_category": "molluscs"
+    },
+    {
+      "id": "cod",
+      "label": "Cod",
+      "category": "Fish",
+      "aliases": [],
+      "parent": "fish",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "cod",
+      "source_category": "fish"
+    },
+    {
+      "id": "mackerel",
+      "label": "Mackerel",
+      "category": "Fish",
+      "aliases": [],
+      "parent": "fish",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "mackerel",
+      "source_category": "fish"
+    },
+    {
+      "id": "flounder",
+      "label": "Flounder",
+      "category": "Fish",
+      "aliases": [],
+      "parent": "fish",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "flounder",
+      "source_category": "fish"
+    },
+    {
+      "id": "halibut",
+      "label": "Halibut",
+      "category": "Fish",
+      "aliases": [],
+      "parent": "fish",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "halibut",
+      "source_category": "fish"
+    },
+    {
+      "id": "turbot",
+      "label": "Turbot",
+      "category": "Fish",
+      "aliases": [],
+      "parent": "fish",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "turbot",
+      "source_category": "fish"
+    },
+    {
+      "id": "haddock",
+      "label": "Haddock",
+      "category": "Fish",
+      "aliases": [],
+      "parent": "fish",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "haddock",
+      "source_category": "fish"
+    },
+    {
+      "id": "sole",
+      "label": "Sole",
+      "category": "Fish",
+      "aliases": [],
+      "parent": "fish",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "sole",
+      "source_category": "fish"
+    },
+    {
+      "id": "trout",
+      "label": "Trout",
+      "category": "Fish",
+      "aliases": [],
+      "parent": "fish",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "trout",
+      "source_category": "fish"
+    },
+    {
+      "id": "sardine",
+      "label": "Sardine",
+      "category": "Fish",
+      "aliases": [],
+      "parent": "fish",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "sardine",
+      "source_category": "fish"
+    },
+    {
+      "id": "celery",
+      "label": "Celery",
+      "category": "Celery",
+      "aliases": [],
+      "parent": "celery",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "celery",
+      "source_category": "celery"
+    },
+    {
+      "id": "mustard",
+      "label": "Mustard",
+      "category": "Mustard",
+      "aliases": [],
+      "parent": "mustard",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "mustard",
+      "source_category": "mustard"
+    },
+    {
+      "id": "lupin",
+      "label": "Lupin",
+      "category": "Legumes",
+      "aliases": [],
+      "parent": "lupin",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "lupin",
+      "source_category": "lupin"
+    },
+    {
+      "id": "orange",
+      "label": "Orange",
+      "category": "Fruit",
+      "aliases": [],
+      "parent": "orange",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "orange",
+      "source_category": "orange"
+    },
+    {
+      "id": "kiwi",
+      "label": "Kiwi",
+      "category": "Fruit",
+      "aliases": [],
+      "parent": "kiwi",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "kiwi",
+      "source_category": "kiwi"
+    },
+    {
+      "id": "banana",
+      "label": "Banana",
+      "category": "Fruit",
+      "aliases": [],
+      "parent": "banana",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "banana",
+      "source_category": "banana"
+    },
+    {
+      "id": "peach",
+      "label": "Peach",
+      "category": "Fruit",
+      "aliases": [],
+      "parent": "peach",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "peach",
+      "source_category": "peach"
+    },
+    {
+      "id": "apple",
+      "label": "Apple",
+      "category": "Fruit",
+      "aliases": [],
+      "parent": "apple",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "apple",
+      "source_category": "apple"
+    },
+    {
+      "id": "beef",
+      "label": "Beef",
+      "category": "Meat",
+      "aliases": [],
+      "parent": "beef",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "beef",
+      "source_category": "beef"
+    },
+    {
+      "id": "pork",
+      "label": "Pork",
+      "category": "Meat",
+      "aliases": [],
+      "parent": "pork",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "pork",
+      "source_category": "pork"
+    },
+    {
+      "id": "chicken",
+      "label": "Chicken",
+      "category": "Meat",
+      "aliases": [],
+      "parent": "chicken",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "chicken",
+      "source_category": "chicken"
+    },
+    {
+      "id": "gelatin",
+      "label": "Gelatin",
+      "category": "Gelatin",
+      "aliases": [],
+      "parent": "gelatin",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "gelatin",
+      "source_category": "gelatin"
+    },
+    {
+      "id": "yamaimo",
+      "label": "Yamaimo",
+      "category": "Yams",
+      "aliases": [],
+      "parent": "yamaimo",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "yamaimo",
+      "source_category": "yamaimo"
+    },
+    {
+      "id": "matsutake",
+      "label": "Matsutake",
+      "category": "Mushrooms",
+      "aliases": [],
+      "parent": "matsutake",
+      "source": "https://github.com/openfoodfacts/openfoodfacts-server/blob/main/taxonomies/allergens.txt",
+      "source_term": "matsutake",
+      "source_category": "matsutake"
+    }
+  ]
+}

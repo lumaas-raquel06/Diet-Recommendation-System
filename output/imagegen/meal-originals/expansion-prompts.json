@@ -1,0 +1,53 @@
+{
+  "tool": "Built-in imagegen",
+  "images": [
+    {
+      "id": "shrimp",
+      "prompt": "Square photorealistic food catalog illustration of cooked whole shrimp sautéed with garlic. Single modest portion on a centered white bowl or plate, warm neutral wooden tabletop, soft natural daylight, three-quarter overhead angle, no text, watermark, people, rice sides or extra garnish. This is a representative dish-family illustration, not a precise recipe photograph."
+    },
+    {
+      "id": "beef",
+      "prompt": "Square photorealistic food catalog illustration of Filipino thin sliced cooked beef with garlic. Single modest portion on a centered white bowl or plate, warm neutral wooden tabletop, soft natural daylight, three-quarter overhead angle, no text, watermark, people, rice sides or extra garnish. This is a representative dish-family illustration, not a precise recipe photograph."
+    },
+    {
+      "id": "pork",
+      "prompt": "Square photorealistic food catalog illustration of golden cooked pork chop. Single modest portion on a centered white bowl or plate, warm neutral wooden tabletop, soft natural daylight, three-quarter overhead angle, no text, watermark, people, rice sides or extra garnish. This is a representative dish-family illustration, not a precise recipe photograph."
+    },
+    {
+      "id": "pork_veg",
+      "prompt": "Square photorealistic food catalog illustration of cooked pork belly and green vegetables. Single modest portion on a centered white bowl or plate, warm neutral wooden tabletop, soft natural daylight, three-quarter overhead angle, no text, watermark, people, rice sides or extra garnish. This is a representative dish-family illustration, not a precise recipe photograph."
+    },
+    {
+      "id": "mussels",
+      "prompt": "Square photorealistic food catalog illustration of cooked mussels in ginger broth. Single modest portion on a centered white bowl or plate, warm neutral wooden tabletop, soft natural daylight, three-quarter overhead angle, no text, watermark, people, rice sides or extra garnish. This is a representative dish-family illustration, not a precise recipe photograph."
+    },
+    {
+      "id": "fish",
+      "prompt": "Square photorealistic food catalog illustration of cooked whole fish with tomato and onion. Single modest portion on a centered white bowl or plate, warm neutral wooden tabletop, soft natural daylight, three-quarter overhead angle, no text, watermark, people, rice sides or extra garnish. This is a representative dish-family illustration, not a precise recipe photograph."
+    },
+    {
+      "id": "squid",
+      "prompt": "Square photorealistic food catalog illustration of cooked squid rings in a light garlic tomato sauce. Single modest portion on a centered white bowl or plate, warm neutral wooden tabletop, soft natural daylight, three-quarter overhead angle, no text, watermark, people, rice sides or extra garnish. This is a representative dish-family illustration, not a precise recipe photograph."
+    },
+    {
+      "id": "chicken",
+      "prompt": "Square photorealistic food catalog illustration of cooked chicken pieces with onion and garlic. Single modest portion on a centered white bowl or plate, warm neutral wooden tabletop, soft natural daylight, three-quarter overhead angle, no text, watermark, people, rice sides or extra garnish. This is a representative dish-family illustration, not a precise recipe photograph."
+    },
+    {
+      "id": "egg_veg",
+      "prompt": "Square photorealistic food catalog illustration of cooked egg with cabbage and carrots. Single modest portion on a centered white bowl or plate, warm neutral wooden tabletop, soft natural daylight, three-quarter overhead angle, no text, watermark, people, rice sides or extra garnish. This is a representative dish-family illustration, not a precise recipe photograph."
+    },
+    {
+      "id": "tofu_veg",
+      "prompt": "Square photorealistic food catalog illustration of tofu cubes with broccoli, carrots and mushrooms. Single modest portion on a centered white bowl or plate, warm neutral wooden tabletop, soft natural daylight, three-quarter overhead angle, no text, watermark, people, rice sides or extra garnish. This is a representative dish-family illustration, not a precise recipe photograph."
+    },
+    {
+      "id": "noodles",
+      "prompt": "Square photorealistic food catalog illustration of Filipino thin noodle soup with vegetables. Single modest portion on a centered white bowl or plate, warm neutral wooden tabletop, soft natural daylight, three-quarter overhead angle, no text, watermark, people, rice sides or extra garnish. This is a representative dish-family illustration, not a precise recipe photograph."
+    },
+    {
+      "id": "corned_beef",
+      "prompt": "Square photorealistic food catalog illustration of cooked shredded corned beef with diced potato and onion. Single modest portion on a centered white bowl or plate, warm neutral wooden tabletop, soft natural daylight, three-quarter overhead angle, no text, watermark, people, rice sides or extra garnish. This is a representative dish-family illustration, not a precise recipe photograph."
+    }
+  ]
+}

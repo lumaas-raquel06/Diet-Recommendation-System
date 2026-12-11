@@ -1,0 +1,13 @@
+{
+  "tool": "Built-in imagegen",
+  "images": [
+    {
+      "id": "ds083",
+      "prompt": "Square photorealistic illustrative food thumbnail: Filipino baked mussels on the half shell with melted cheddar, butter, garlic and parsley, modest serving centered on white plate, warm wood tabletop, natural daylight, overhead three-quarter angle, no text or extra sides."
+    },
+    {
+      "id": "ds128",
+      "prompt": "Square photorealistic illustrative food thumbnail: Filipino golden baked coconut macaroons made with desiccated coconut, condensed milk, butter and eggs, modest serving centered on white plate, warm wood tabletop, natural daylight, overhead three-quarter angle, no text or extra sides."
+    }
+  ]
+}

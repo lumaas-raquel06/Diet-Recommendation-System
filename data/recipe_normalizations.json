@@ -1,0 +1,4407 @@
+{
+  "description": "Explicit normalization mappings for a small factual subset. Not clinically or commercially verified recipes.",
+  "records": [
+    {
+      "source_row": 46,
+      "id": "ds046",
+      "category": "lunch",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "milkfish",
+          "quantity": 1.0,
+          "unit": "piece"
+        },
+        {
+          "name": "eggplant",
+          "quantity": 1.0,
+          "unit": "piece"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece"
+        },
+        {
+          "name": "garlic",
+          "quantity": 4.0,
+          "unit": "clove"
+        },
+        {
+          "name": "ginger",
+          "quantity": 1.0,
+          "unit": "thumb"
+        },
+        {
+          "name": "vinegar",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "name": "water",
+          "quantity": 1.0,
+          "unit": "cup"
+        },
+        {
+          "name": "finger_chili",
+          "quantity": 3.0,
+          "unit": "piece"
+        },
+        {
+          "name": "salt",
+          "quantity": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "name": "peppercorn",
+          "quantity": 1.0,
+          "unit": "tsp"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tsp"
+        }
+      ],
+      "conversion_notes": [
+        "The source says 4 garlic; normalized to 4 cloves.",
+        "Canola oil is represented by the existing oil ingredient."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Paksiw na Bangus",
+      "ingredient_text_sha256": "3458de50153800dfc1cd99e9474283465632d345d3205c71187ca8052e744226"
+    },
+    {
+      "source_row": 79,
+      "id": "ds079",
+      "category": "breakfast",
+      "estimated_php_per_serving": 35,
+      "batch_yield": 1,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "eggplant",
+          "quantity": 1.0,
+          "unit": "piece"
+        },
+        {
+          "name": "egg",
+          "quantity": 1.0,
+          "unit": "piece"
+        },
+        {
+          "name": "salt",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "name": "pepper",
+          "quantity": 0.125,
+          "unit": "tsp"
+        },
+        {
+          "name": "oil",
+          "quantity": 0.25,
+          "unit": "cup"
+        }
+      ],
+      "conversion_notes": [
+        "Cooking oil is modeled as plain canola oil for this demonstration adaptation."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Basic Tortang Talong Recipe",
+      "ingredient_text_sha256": "7b45d197e5cdc38e8137073f090dd4e13ac4c64a733bc35a25339151751e49c4"
+    },
+    {
+      "source_row": 82,
+      "id": "ds082",
+      "category": "lunch",
+      "estimated_php_per_serving": 55,
+      "batch_yield": 2,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "bottle_gourd",
+          "quantity": 1.0,
+          "unit": "piece"
+        },
+        {
+          "name": "pork",
+          "quantity": 6.0,
+          "unit": "oz"
+        },
+        {
+          "name": "tomato",
+          "quantity": 1.0,
+          "unit": "piece"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece"
+        },
+        {
+          "name": "garlic",
+          "quantity": 4.0,
+          "unit": "clove"
+        },
+        {
+          "name": "pepper",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "name": "oil",
+          "quantity": 3.0,
+          "unit": "tbsp"
+        },
+        {
+          "name": "water",
+          "quantity": 1.5,
+          "unit": "cup"
+        }
+      ],
+      "conversion_notes": [
+        "Small bottle gourd and medium vegetables retain piece units; sizes are not converted to grams.",
+        "Cooking oil is modeled as plain canola oil for this demonstration adaptation."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Upo Guisado Recipe",
+      "ingredient_text_sha256": "1c7c8d8b3e00160c6278377f21e8df34706c9b17abe3e876c1bdfe693c490b3e"
+    },
+    {
+      "source_row": 95,
+      "id": "ds095",
+      "category": "dinner",
+      "estimated_php_per_serving": 75,
+      "batch_yield": 3,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "pork",
+          "quantity": 1.0,
+          "unit": "lb"
+        },
+        {
+          "name": "bay_leaf",
+          "quantity": 4.0,
+          "unit": "piece"
+        },
+        {
+          "name": "salt",
+          "quantity": 1.5,
+          "unit": "tbsp"
+        },
+        {
+          "name": "pepper",
+          "quantity": 0.25,
+          "unit": "tsp"
+        },
+        {
+          "name": "water",
+          "quantity": 4.0,
+          "unit": "cup"
+        }
+      ],
+      "conversion_notes": [],
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Tulapho Recipe (Crispy Fried Pork)",
+      "ingredient_text_sha256": "19ea7678576adad4ca6ef4e5736ff712d30ca0b817803afdbe832272bc897591"
+    },
+    {
+      "source_row": 101,
+      "id": "ds101",
+      "category": "snack",
+      "estimated_php_per_serving": 35,
+      "batch_yield": 6,
+      "groups": [
+        "grain",
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "coconut_milk",
+          "quantity": 6.0,
+          "unit": "cup"
+        },
+        {
+          "name": "glutinous_rice",
+          "quantity": 0.75,
+          "unit": "cup"
+        },
+        {
+          "name": "mung_beans",
+          "quantity": 1.0,
+          "unit": "cup"
+        },
+        {
+          "name": "corn",
+          "quantity": 1.0,
+          "unit": "cup"
+        },
+        {
+          "name": "sugar",
+          "quantity": 1.0,
+          "unit": "cup"
+        },
+        {
+          "name": "vanilla_extract",
+          "quantity": 1.0,
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "quantity": 0.25,
+          "unit": "tsp"
+        }
+      ],
+      "conversion_notes": [
+        "Optional quantified salt retained. Coconut milk is modeled as pure coconut milk, not dairy milk."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ginataang Mais at Monggo",
+      "ingredient_text_sha256": "643fb341baa3bf9ec0bb1c0de9c999f93eecb54af8d0ec36caeaf3b587bf8329"
+    },
+    {
+      "source_row": 125,
+      "id": "ds125",
+      "category": "snack",
+      "estimated_php_per_serving": 50,
+      "batch_yield": 2,
+      "groups": [
+        "fruit",
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "avocado",
+          "quantity": 1.0,
+          "unit": "piece"
+        },
+        {
+          "name": "ice",
+          "quantity": 2.0,
+          "unit": "cup"
+        },
+        {
+          "name": "milk",
+          "quantity": 1.0,
+          "unit": "cup"
+        },
+        {
+          "name": "honey",
+          "quantity": 2.0,
+          "unit": "tbsp"
+        }
+      ],
+      "conversion_notes": [
+        "One large avocado retained as a piece rather than selecting a gram value from the source range.",
+        "Dataset yield is 2 glasses; each glass is treated as one serving."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Filipino Avocado Shake Recipe",
+      "ingredient_text_sha256": "a472a7ac9e3a7c83cd56fdb5d7f22d9471462bc178509a4d4bed9410671a22d8"
+    },
+    {
+      "source_row": 129,
+      "id": "ds129",
+      "category": "snack",
+      "estimated_php_per_serving": 55,
+      "batch_yield": 1,
+      "groups": [
+        "fruit"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "mango",
+          "quantity": 3.0,
+          "unit": "piece"
+        },
+        {
+          "name": "ice",
+          "quantity": 2.0,
+          "unit": "cup"
+        },
+        {
+          "name": "water",
+          "quantity": 1.0,
+          "unit": "cup"
+        },
+        {
+          "name": "honey",
+          "quantity": 1.0,
+          "unit": "tbsp"
+        }
+      ],
+      "conversion_notes": [
+        "The dataset yield is one 16 oz serving; source ingredient quantities retained without assuming a corrected yield."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Filipino Mango Shake Recipe",
+      "ingredient_text_sha256": "4e0d775b2d16eeeb64dd081f66774fdff643d2dbf38303fc3790e4a0af0be668"
+    },
+    {
+      "source_row": 133,
+      "id": "ds133",
+      "category": "snack",
+      "estimated_php_per_serving": 12,
+      "batch_yield": 12,
+      "groups": [
+        "grain"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "glutinous_rice_flour",
+          "quantity": 1.0,
+          "unit": "cup"
+        },
+        {
+          "name": "water",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "name": "young_coconut",
+          "quantity": 1.5,
+          "unit": "cup"
+        },
+        {
+          "name": "coconut_milk",
+          "quantity": 400.0,
+          "unit": "ml"
+        },
+        {
+          "name": "brown_sugar",
+          "quantity": 0.75,
+          "unit": "cup"
+        }
+      ],
+      "conversion_notes": [
+        "The source text 11/2 cups is interpreted as 1 1/2 cups.",
+        "Source yield is 12 pieces; each piece is treated as one serving."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Inday Inday Recipe (Ilonggo Rice Cake)",
+      "ingredient_text_sha256": "e93e782ed612fe6f7ff8a4e39108b0ddb5f39eecc25a201d2aca1fd9a2e35436"
+    },
+    {
+      "source_row": 83,
+      "id": "ds083",
+      "category": "dinner",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "mussel",
+          "quantity": 2.0,
+          "unit": "lb"
+        },
+        {
+          "name": "garlic",
+          "quantity": 1.0,
+          "unit": "head"
+        },
+        {
+          "name": "parsley",
+          "quantity": 1.0,
+          "unit": "tbsp"
+        },
+        {
+          "name": "cheddar_cheese",
+          "quantity": 0.75,
+          "unit": "cup"
+        },
+        {
+          "name": "butter",
+          "quantity": 0.25,
+          "unit": "cup"
+        },
+        {
+          "name": "water",
+          "quantity": 4.0,
+          "unit": "cup"
+        },
+        {
+          "name": "oil",
+          "quantity": 4.0,
+          "unit": "tbsp"
+        }
+      ],
+      "conversion_notes": [
+        "Selected cheddar from the source alternative quickmelt or cheddar.",
+        "Cooking oil modeled as plain canola oil."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Baked Tahong with Butter Cheese and Roasted Garlic Recipe",
+      "ingredient_text_sha256": "475514d7c247f4932dbe85621733a2f4bbed36e35efdd67533f2d32ab279dc21"
+    },
+    {
+      "source_row": 128,
+      "id": "ds128",
+      "category": "snack",
+      "estimated_php_per_serving": 15,
+      "batch_yield": 24,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "desiccated_coconut",
+          "quantity": 400.0,
+          "unit": "g"
+        },
+        {
+          "name": "condensed_milk",
+          "quantity": 400.0,
+          "unit": "g"
+        },
+        {
+          "name": "vanilla_extract",
+          "quantity": 1.0,
+          "unit": "tsp"
+        },
+        {
+          "name": "butter",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "name": "brown_sugar",
+          "quantity": 0.5,
+          "unit": "cup"
+        },
+        {
+          "name": "egg",
+          "quantity": 4.0,
+          "unit": "piece"
+        }
+      ],
+      "conversion_notes": [
+        "Source yield 24 pieces; each piece is one snack serving."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Filipino Coconut Macaroons",
+      "ingredient_text_sha256": "d0f3d7bc09d1dc7bc5bb0a34d98739223037ffea31c556df76eced0f1240146d"
+    },
+    {
+      "source_row": 1,
+      "id": "ds001",
+      "category": "dinner",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 6,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons oil"
+        },
+        {
+          "name": "egg",
+          "quantity": 6.0,
+          "unit": "piece",
+          "source_line": "6 large eggs well beaten"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion peeled and sliced thinly"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic peeled and minced"
+        },
+        {
+          "name": "carrot",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 large carrots peeled and julienned"
+        },
+        {
+          "name": "cabbage",
+          "quantity": 1.0,
+          "unit": "head",
+          "source_line": "1 head cabbage shredded"
+        },
+        {
+          "name": "soy_sauce",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon soy sauce"
+        },
+        {
+          "name": "sugar",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source_line": "1 teaspoon sugar"
+        },
+        {
+          "name": "seasoning_mix",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1 sachet (8 grams) Magic Sarap all-purpose seasoning"
+        },
+        {
+          "name": "pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ginisang Repolyo with Eggs",
+      "ingredient_text_sha256": "826165a058eb4c9bf1b6470578b8cde88bd1e8e0a6d2b112aa9b611cf1bd221d"
+    },
+    {
+      "source_row": 2,
+      "id": "ds002",
+      "category": "breakfast",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 6,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons oil"
+        },
+        {
+          "name": "egg",
+          "quantity": 6.0,
+          "unit": "piece",
+          "source_line": "6 eggs, well beaten"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "chayote",
+          "quantity": 4.0,
+          "unit": "piece",
+          "source_line": "4 chayote, peeled and cut into 1/4 inch strips"
+        },
+        {
+          "name": "seasoning_mix",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1 packet (8 gms) Maggi Magic Sarap"
+        },
+        {
+          "name": "pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Chayote and Egg Stir-fry",
+      "ingredient_text_sha256": "03548b604efd633f72eb48e9ad8851abde4ddd00c26001c969a11543cb524ff2"
+    },
+    {
+      "source_row": 3,
+      "id": "ds003",
+      "category": "dinner",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "tilapia",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "4 (4 ounces each) tilapia fillets"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        },
+        {
+          "name": "oil",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons canola oil"
+        },
+        {
+          "name": "salted_black_beans",
+          "quantity": 1.0,
+          "unit": "cup",
+          "source_line": "1 cup salted black beans (tausi), rinsed and drained"
+        },
+        {
+          "name": "chili_garlic_sauce",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons chili garlic sauce"
+        },
+        {
+          "name": "soy_sauce",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source_line": "1 teaspoon soy sauce"
+        },
+        {
+          "name": "water",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup water"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Tilapia in Black Bean Garlic Sauce",
+      "ingredient_text_sha256": "9ac3c2a3d66abebc8e4932045792df576e1b609da9532cfbe2c1f3f205947451"
+    },
+    {
+      "source_row": 4,
+      "id": "ds004",
+      "category": "breakfast",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 6.0,
+          "unit": "clove",
+          "source_line": "6 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "tomato",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "10 large very ripe Roma tomatoes, chopped (about 4 cups)"
+        },
+        {
+          "name": "seasoning_mix",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1 packet (8 gms) Maggi Magic Sarap"
+        },
+        {
+          "name": "pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "pepper to taste"
+        },
+        {
+          "name": "egg",
+          "quantity": 3.0,
+          "unit": "piece",
+          "source_line": "3 eggs, well beaten"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Kultyas",
+      "ingredient_text_sha256": "130a4644ed794e20977d97642bc51ed617264b14ab3f18ec4f8ca796383db067"
+    },
+    {
+      "source_row": 5,
+      "id": "ds005",
+      "category": "dinner",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "pork",
+          "quantity": 4.0,
+          "unit": "piece",
+          "source_line": "4 bone-in pork chops, about 1/2-inch thick"
+        },
+        {
+          "name": "egg",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 egg white"
+        },
+        {
+          "name": "salt",
+          "quantity": 1.5,
+          "unit": "tsp",
+          "source_line": "1 1/2 teaspoons salt"
+        },
+        {
+          "name": "cornstarch",
+          "quantity": 0.75,
+          "unit": "cup",
+          "source_line": "3/4 cup cornstarch"
+        },
+        {
+          "name": "oil",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "canola oil"
+        },
+        {
+          "name": "pepper",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "source_line": "1/4 teaspoon pepper"
+        },
+        {
+          "name": "garlic",
+          "quantity": 1.0,
+          "unit": "head",
+          "source_line": "1 head garlic, peeled and minced"
+        },
+        {
+          "name": "chili",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 pieces jalapeno, cut thinly"
+        },
+        {
+          "name": "green_onion",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 green onions, chopped"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Salt and Pepper Pork Chops",
+      "ingredient_text_sha256": "2683338d5dde0297524fe91153d6e36bde3ddc9cbe6a3c2954efac844c638983"
+    },
+    {
+      "source_row": 6,
+      "id": "ds006",
+      "category": "lunch",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 6,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "shrimp",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source_line": "2 pounds large shrimp, head-on and shell-on"
+        },
+        {
+          "name": "wheat_flour",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup flour"
+        },
+        {
+          "name": "cornstarch",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup cornstarch"
+        },
+        {
+          "name": "salt",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source_line": "1 teaspoon salt"
+        },
+        {
+          "name": "pepper",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source_line": "1 teaspoon black pepper"
+        },
+        {
+          "name": "oil",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "oil"
+        },
+        {
+          "name": "garlic",
+          "quantity": 1.0,
+          "unit": "head",
+          "source_line": "1 head garlic, peeled and minced"
+        },
+        {
+          "name": "chili",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 jalapenos, cut into thin slices"
+        },
+        {
+          "name": "green_onion",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup green onions, chopped"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Salt and Pepper Shrimp",
+      "ingredient_text_sha256": "5e853fded63fbe90ec2a6fc268a29aa041198f4050ecbb399e3a5213e350ab7b"
+    },
+    {
+      "source_row": 7,
+      "id": "ds007",
+      "category": "breakfast",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 6,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "fish_sauce",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup fish sauce"
+        },
+        {
+          "name": "brown_sugar",
+          "quantity": 0.75,
+          "unit": "cup",
+          "source_line": "3/4 cup brown sugar"
+        },
+        {
+          "name": "garlic",
+          "quantity": 1.0,
+          "unit": "head",
+          "source_line": "1 head garlic, peeled and minced"
+        },
+        {
+          "name": "pepper",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "source_line": "1/2 teaspoon ground black pepper"
+        },
+        {
+          "name": "beef",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source_line": "2 pounds carabao meat, sliced thinly"
+        },
+        {
+          "name": "water",
+          "quantity": 1.0,
+          "unit": "cup",
+          "source_line": "1 cup water"
+        },
+        {
+          "name": "oil",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons canola oil"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Beef Tapa",
+      "ingredient_text_sha256": "f6a29a88fe21eb283e81dd65134bc1fda3677d2c151c90450d6235bc617bb32e"
+    },
+    {
+      "source_row": 8,
+      "id": "ds008",
+      "category": "lunch",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "shrimp",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source_line": "1 pound large shrimp, shell and head on"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and sliced thinly"
+        },
+        {
+          "name": "garlic",
+          "quantity": 4.0,
+          "unit": "clove",
+          "source_line": "4 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source_line": "1 teaspoon fish sauce"
+        },
+        {
+          "name": "tomato_sauce",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup tomato sauce"
+        },
+        {
+          "name": "oyster_sauce",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons oyster sauce"
+        },
+        {
+          "name": "salt",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Shrimp with Oyster Sauce",
+      "ingredient_text_sha256": "dcdbc0e5f6ea1a4e012953da23e21529986d3fb9a6d4731972aed26dbf2295b0"
+    },
+    {
+      "source_row": 9,
+      "id": "ds009",
+      "category": "dinner",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 6,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "bitter_gourd",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 large ampalaya"
+        },
+        {
+          "name": "beef",
+          "quantity": 0.5,
+          "unit": "lb",
+          "source_line": "1/2 pound top sirloin, sliced into thin strips"
+        },
+        {
+          "name": "soy_sauce",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons soy sauce"
+        },
+        {
+          "name": "oyster_sauce",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons oyster sauce"
+        },
+        {
+          "name": "sesame_oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon sesame oil"
+        },
+        {
+          "name": "cornstarch",
+          "quantity": 4.0,
+          "unit": "tsp",
+          "source_line": "4 teaspoons cornstarch"
+        },
+        {
+          "name": "oil",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and sliced thinly"
+        },
+        {
+          "name": "garlic",
+          "quantity": 4.0,
+          "unit": "clove",
+          "source_line": "4 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "water",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup water"
+        },
+        {
+          "name": "sugar",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source_line": "1 teaspoon sugar"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ampalaya con Carne",
+      "ingredient_text_sha256": "cf9741eba883a0e810ea9659007e46681f25102b8e95989cae5ab7d9516431b5"
+    },
+    {
+      "source_row": 10,
+      "id": "ds010",
+      "category": "lunch",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and sliced thinly"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "ginger",
+          "quantity": 1.0,
+          "unit": "thumb",
+          "source_line": "1 thumb size ginger, peeled and julienned"
+        },
+        {
+          "name": "tomato",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 large tomato, chopped"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons fish sauce"
+        },
+        {
+          "name": "water",
+          "quantity": 4.0,
+          "unit": "cup",
+          "source_line": "4 cups water"
+        },
+        {
+          "name": "mussel",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source_line": "2 pounds half-shell frozen mussels, thawed"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper"
+        },
+        {
+          "name": "spinach",
+          "quantity": 1.0,
+          "unit": "bunch",
+          "source_line": "1 bunch fresh spinach, stems trimmed"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Sinabawang Tahong",
+      "ingredient_text_sha256": "4c4cca4a66256b5835fe16284dd9eea3ccab5ead42c2f106d51cab28a5414ab7"
+    },
+    {
+      "source_row": 11,
+      "id": "ds011",
+      "category": "dinner",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "shrimp",
+          "quantity": 0.5,
+          "unit": "lb",
+          "source_line": "1/2 pound shrimp"
+        },
+        {
+          "name": "shrimp_juice",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup shrimp juice"
+        },
+        {
+          "name": "pork",
+          "quantity": 0.25,
+          "unit": "lb",
+          "source_line": "1/4 pound pork belly, chopped"
+        },
+        {
+          "name": "young_coconut",
+          "quantity": 2.0,
+          "unit": "cup",
+          "source_line": "2 cups young coconut, shredded"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 4.0,
+          "unit": "piece",
+          "source_line": "4 garlic cloves, peeled and minced"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper, to taste"
+        },
+        {
+          "name": "coconut_cream",
+          "quantity": 2.0,
+          "unit": "cup",
+          "source_line": "2 cups coconut cream"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Pinais na Hipon",
+      "ingredient_text_sha256": "4cdaf40210b0a95e95bcf3a5c29addd5155f02e2ae9bfd31a214c1bbd524d4b5"
+    },
+    {
+      "source_row": 12,
+      "id": "ds012",
+      "category": "lunch",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "pompano",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 pieces whole Golden pompano, cleaned and gutted"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "ginger",
+          "quantity": 1.0,
+          "unit": "thumb",
+          "source_line": "1 thumb-size ginger, peeled and minced"
+        },
+        {
+          "name": "tomato",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 large Roma tomatoes, chopped"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon fish sauce"
+        },
+        {
+          "name": "water",
+          "quantity": 2.0,
+          "unit": "cup",
+          "source_line": "2 cups water"
+        },
+        {
+          "name": "tamarind_mix",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon tamarind powder"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Pinangat na Pompano",
+      "ingredient_text_sha256": "91dfa392dc6e300d624b707a58465f8060699120d7b7b8860d177abea5a865d5"
+    },
+    {
+      "source_row": 13,
+      "id": "ds013",
+      "category": "breakfast",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 6,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "soy_sauce",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup soy sauce"
+        },
+        {
+          "name": "calamansi_juice",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup calamansi juice"
+        },
+        {
+          "name": "garlic",
+          "quantity": 1.0,
+          "unit": "head",
+          "source_line": "1 head garlic, peeled and minced"
+        },
+        {
+          "name": "sugar",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons sugar"
+        },
+        {
+          "name": "salt",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "source_line": "1/2 teaspoon salt"
+        },
+        {
+          "name": "pepper",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "source_line": "1/4 teaspoon pepper"
+        },
+        {
+          "name": "beef",
+          "quantity": 3.0,
+          "unit": "lb",
+          "source_line": "3 pounds beef sirloin, thinly sliced"
+        },
+        {
+          "name": "oil",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "canola oil"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Filipino Beef Tapa",
+      "ingredient_text_sha256": "163697fe3d3158262f436b8c9464d37cc124a3e8533961940e13d51c3e0cd5f7"
+    },
+    {
+      "source_row": 14,
+      "id": "ds014",
+      "category": "breakfast",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 6,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "chicken",
+          "quantity": 3.0,
+          "unit": "lb",
+          "source_line": "3 pounds boneless, skinless chicken thigh or leg meat"
+        },
+        {
+          "name": "soy_sauce",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup soy sauce"
+        },
+        {
+          "name": "lemon",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup lemon juice"
+        },
+        {
+          "name": "garlic",
+          "quantity": 1.0,
+          "unit": "head",
+          "source_line": "1 head garlic, peeled and minced"
+        },
+        {
+          "name": "brown_sugar",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons brown sugar"
+        },
+        {
+          "name": "salt",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "source_line": "1/2 teaspoon salt"
+        },
+        {
+          "name": "pepper",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "source_line": "1/4 teaspoon pepper"
+        },
+        {
+          "name": "water",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup water"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon oil"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Chicken Tapa",
+      "ingredient_text_sha256": "31b2d7159a50c3072ee1ffd88d9725b19ea7049bd4221280846b28582b5ac81a"
+    },
+    {
+      "source_row": 15,
+      "id": "ds015",
+      "category": "dinner",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "pork",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source_line": "1 pound pork belly, cut into thin strips"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and sliced thinly"
+        },
+        {
+          "name": "garlic",
+          "quantity": 5.0,
+          "unit": "clove",
+          "source_line": "5 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "vinegar",
+          "quantity": 0.75,
+          "unit": "cup",
+          "source_line": "3/4 cup vinegar"
+        },
+        {
+          "name": "soy_sauce",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup soy sauce"
+        },
+        {
+          "name": "water",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup water"
+        },
+        {
+          "name": "string_beans",
+          "quantity": 1.0,
+          "unit": "bunch",
+          "source_line": "1 bunch yard long beans (sitaw), ends trimmed and cut into 3-inch lengths"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        },
+        {
+          "name": "garlic",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "fried garlic bits, optional"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Adobong Sitaw with Pork",
+      "ingredient_text_sha256": "f7164b0632c58da37c68f003d8e99200ed68daad569726bfc7b2e835a1e8e935"
+    },
+    {
+      "source_row": 16,
+      "id": "ds016",
+      "category": "lunch",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "beef",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source_line": "2 pounds ribeye steak, cut into 1-inch cubes"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        },
+        {
+          "name": "worcestershire_sauce",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons Worcestershire sauce"
+        },
+        {
+          "name": "soy_sauce",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons soy sauce"
+        },
+        {
+          "name": "brown_sugar",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source_line": "1 teaspoon brown sugar"
+        },
+        {
+          "name": "chili",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "source_line": "1/4 teaspoon red chili pepper flakes"
+        },
+        {
+          "name": "butter",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons butter"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon olive oil"
+        },
+        {
+          "name": "garlic",
+          "quantity": 1.0,
+          "unit": "head",
+          "source_line": "1 head garlic, peeled and minced"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Beef Salpicao",
+      "ingredient_text_sha256": "206f4092cb3e4229dc12336ded5fa7d9a8ccc1d924c05b6d4db90bd7241a716c"
+    },
+    {
+      "source_row": 17,
+      "id": "ds017",
+      "category": "dinner",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 3.0,
+          "unit": "clove",
+          "source_line": "3 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "ginger",
+          "quantity": 1.0,
+          "unit": "thumb",
+          "source_line": "1 thumb-sized ginger, peeled and julienned"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon fish sauce"
+        },
+        {
+          "name": "water",
+          "quantity": 2.0,
+          "unit": "cup",
+          "source_line": "2 cups water"
+        },
+        {
+          "name": "frog",
+          "quantity": 4.0,
+          "unit": "piece",
+          "source_line": "4 frog legs"
+        },
+        {
+          "name": "spinach",
+          "quantity": 0.5,
+          "unit": "bunch",
+          "source_line": "1/2 bunch spinach"
+        },
+        {
+          "name": "chayote",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 chayote"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Tinolang Palaka",
+      "ingredient_text_sha256": "54a72ed3454826e80f039311260a8d31d1bd6e52053c59b8ce027c3171397061"
+    },
+    {
+      "source_row": 18,
+      "id": "ds018",
+      "category": "lunch",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "canola oil"
+        },
+        {
+          "name": "tilapia",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 tilapia, cleaned and gutted"
+        },
+        {
+          "name": "water",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "water"
+        },
+        {
+          "name": "bamboo_shoot",
+          "quantity": 2.0,
+          "unit": "cup",
+          "source_line": "2 cups labong, julienned"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and quartered"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup bagoong monamon (fermented fish sauce)"
+        },
+        {
+          "name": "jute_leaf",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1 bunch saluyot, leaves separated from stems (about 4 cups leaves)"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Dinengdeng na Saluyot at Labong",
+      "ingredient_text_sha256": "baa1559a254ce3fa0a5a183cf1095d543bfa8161171f1ad7cefe25bca6113bc0"
+    },
+    {
+      "source_row": 19,
+      "id": "ds019",
+      "category": "dinner",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "shrimp",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source_line": "2 pounds large shrimp, head-on"
+        },
+        {
+          "name": "butter",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons butter"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source_line": "1 teaspoon canola or olive oil"
+        },
+        {
+          "name": "garlic",
+          "quantity": 1.0,
+          "unit": "head",
+          "source_line": "1 head garlic, peeled and minced"
+        },
+        {
+          "name": "soft_drink",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup 7-up or Sprite"
+        },
+        {
+          "name": "chili",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "source_line": "1/2 teaspoon red chili pepper flakes"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Halabos na Hipon",
+      "ingredient_text_sha256": "65fac3f7e18fcdf4fe1acb84a769311ab5fe21a2be835fab10d7cc7c37565488"
+    },
+    {
+      "source_row": 20,
+      "id": "ds020",
+      "category": "lunch",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "water_spinach",
+          "quantity": 1.0,
+          "unit": "bunch",
+          "source_line": "1 bunch kangkong"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and sliced thinly"
+        },
+        {
+          "name": "garlic",
+          "quantity": 6.0,
+          "unit": "clove",
+          "source_line": "6 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "pork",
+          "quantity": 0.5,
+          "unit": "lb",
+          "source_line": "1/2 pound pork belly, , cut into 1/2 inch thick strips"
+        },
+        {
+          "name": "vinegar",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup vinegar"
+        },
+        {
+          "name": "soy_sauce",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup soy sauce"
+        },
+        {
+          "name": "water",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup water"
+        },
+        {
+          "name": "pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Adobong Kangkong",
+      "ingredient_text_sha256": "b7467dc7478af2abaad94ea3fc09df46420d5d607c4efebb88c5b569a8c65a41"
+    },
+    {
+      "source_row": 21,
+      "id": "ds021",
+      "category": "dinner",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and sliced thinly"
+        },
+        {
+          "name": "garlic",
+          "quantity": 3.0,
+          "unit": "clove",
+          "source_line": "3 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "ginger",
+          "quantity": 2.0,
+          "unit": "thumb",
+          "source_line": "2 thumb-sized ginger, peeled and julienned"
+        },
+        {
+          "name": "chicken",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source_line": "2 pounds bone-in chicken, cut into 3-inch pieces"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons fish sauce"
+        },
+        {
+          "name": "water",
+          "quantity": 4.0,
+          "unit": "cup",
+          "source_line": "4 cups water"
+        },
+        {
+          "name": "bottle_gourd",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1 large upo, peeled and cut into 2-inch wedges (about 2 cups)"
+        },
+        {
+          "name": "spinach",
+          "quantity": 1.0,
+          "unit": "bunch",
+          "source_line": "1 bunch fresh spinach leaves, stems trimmed"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Tinolang Manok sa Upo",
+      "ingredient_text_sha256": "e9590a9a28392f68f0af8c4b7d2bf5e4d2b683d910da3656982c82c0226b5d48"
+    },
+    {
+      "source_row": 22,
+      "id": "ds022",
+      "category": "lunch",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "pompano",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 Pompano, cleaned and gutted"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        },
+        {
+          "name": "oil",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and sliced thinly"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "tomato",
+          "quantity": 3.0,
+          "unit": "piece",
+          "source_line": "3 Roma tomatoes, chopped"
+        },
+        {
+          "name": "water",
+          "quantity": 1.0,
+          "unit": "cup",
+          "source_line": "1 cup water"
+        },
+        {
+          "name": "egg",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 eggs, well-beaten"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Cardillong Isda",
+      "ingredient_text_sha256": "f9169bbd8770d3686ccfcc9ecce9df3516a210324f990087d03cb1b94135a8b8"
+    },
+    {
+      "source_row": 23,
+      "id": "ds023",
+      "category": "dinner",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "bitter_gourd",
+          "quantity": 4.0,
+          "unit": "piece",
+          "source_line": "4 medium ampalaya"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and thinly sliced"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "tomato",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 large Roma tomatoes, chopped"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon fish sauce"
+        },
+        {
+          "name": "shrimp",
+          "quantity": 0.5,
+          "unit": "lb",
+          "source_line": "1/2 pound medium shrimp, peeled and deveined"
+        },
+        {
+          "name": "water",
+          "quantity": 1.0,
+          "unit": "cup",
+          "source_line": "1 cup water"
+        },
+        {
+          "name": "egg",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 eggs, beaten"
+        },
+        {
+          "name": "sugar",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "source_line": "1/2 teaspoon sugar"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ginisang Ampalaya at Hipon",
+      "ingredient_text_sha256": "cf7ddf1574032eab38f3f06414615e768062b76510f68b0b4c2d986dc19b8c84"
+    },
+    {
+      "source_row": 24,
+      "id": "ds024",
+      "category": "lunch",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "shrimp",
+          "quantity": 0.5,
+          "unit": "lb",
+          "source_line": "1/2 pound medium shrimp, head on"
+        },
+        {
+          "name": "water",
+          "quantity": 0.75,
+          "unit": "cup",
+          "source_line": "3/4 cup water"
+        },
+        {
+          "name": "bottle_gourd",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 medium upo"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and sliced thinly"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "tomato",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 medium tomatoes, chopped"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon fish sauce"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ginisang Upo at Hipon",
+      "ingredient_text_sha256": "6cd72e908173ddefd17b99fb0be2bdfa15f37d3eaae0cbdd77fee72217a85c23"
+    },
+    {
+      "source_row": 25,
+      "id": "ds025",
+      "category": "dinner",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "shrimp",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source_line": "1 pound large shrimp"
+        },
+        {
+          "name": "butter",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons butter"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 shallots, peeled and finely chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "chili",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 Thai chili peppers, stemmed and minced"
+        },
+        {
+          "name": "evaporated_milk",
+          "quantity": 1.0,
+          "unit": "cup",
+          "source_line": "1 cup evaporated milk"
+        },
+        {
+          "name": "egg",
+          "quantity": 6.0,
+          "unit": "piece",
+          "source_line": "6 salted egg yolks, mashed"
+        },
+        {
+          "name": "sugar",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "source_line": "1/2 teaspoon sugar"
+        },
+        {
+          "name": "salt",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Salted Eggs Shrimp",
+      "ingredient_text_sha256": "668480135d24a641d724e13fe1a5a39a8e6ec85fa3e8795828be6730433280bd"
+    },
+    {
+      "source_row": 26,
+      "id": "ds026",
+      "category": "lunch",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "tofu",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1 package (12 ounces) tofu"
+        },
+        {
+          "name": "shiitake",
+          "quantity": 6.0,
+          "unit": "piece",
+          "source_line": "6 pieces Shiitake mushrooms"
+        },
+        {
+          "name": "broccoli",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 broccoli crown, cut into florets"
+        },
+        {
+          "name": "carrot",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 large carrots, peeled and cut thinly in a bias"
+        },
+        {
+          "name": "cabbage",
+          "quantity": 0.5,
+          "unit": "piece",
+          "source_line": "1/2 small cabbage, cut into pieces"
+        },
+        {
+          "name": "water",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "water"
+        },
+        {
+          "name": "oil",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 small onion, peeled and sliced thinly"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "cornstarch",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon corn starch"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Chop Suey with Tofu and Shitake Mushrooms",
+      "ingredient_text_sha256": "c5316d6af601433c505e9dd3d62b3fed51dfe52d4d8de25508fef6cca03aa440"
+    },
+    {
+      "source_row": 27,
+      "id": "ds027",
+      "category": "dinner",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "soy_sauce",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup soy sauce"
+        },
+        {
+          "name": "brown_sugar",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source_line": "1 teaspoon brown sugar"
+        },
+        {
+          "name": "oil",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons canola oil"
+        },
+        {
+          "name": "shrimp",
+          "quantity": 0.5,
+          "unit": "lb",
+          "source_line": "1/2 pound medium shrimp, peeled and deveined"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and sliced thinly"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "tomato",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 large Roma tomatoes, chopped"
+        },
+        {
+          "name": "string_beans",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source_line": "1 pound green beans, ends trimmed and cut into halves"
+        },
+        {
+          "name": "pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Green Bean and Shrimp Stir-fry",
+      "ingredient_text_sha256": "dfaa284df9e4f55fc8b336b8509e0e311e612c0d7b2b690f99fd8ef1c1e75ff6"
+    },
+    {
+      "source_row": 28,
+      "id": "ds028",
+      "category": "lunch",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "squid",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source_line": "2 pounds squid"
+        },
+        {
+          "name": "vinegar",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup vinegar"
+        },
+        {
+          "name": "garlic",
+          "quantity": 4.0,
+          "unit": "clove",
+          "source_line": "4 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "pepper",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "source_line": "1/2 teaspoon peppercorns, cracked"
+        },
+        {
+          "name": "bay_leaf",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 bay leaf"
+        },
+        {
+          "name": "oil",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and thinly sliced"
+        },
+        {
+          "name": "tomato",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 large Roma tomatoes, chopped"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon fish sauce"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ginisang Pusit",
+      "ingredient_text_sha256": "3cdec6ca563f94edc8f887f801e79ed974c41ace065907f96d00822f8d6a49c1"
+    },
+    {
+      "source_row": 29,
+      "id": "ds029",
+      "category": "dinner",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "butter",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons butter"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 4.0,
+          "unit": "clove",
+          "source_line": "4 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "ginger",
+          "quantity": 2.0,
+          "unit": "thumb",
+          "source_line": "2 thumb size ginger, peeled and julienned"
+        },
+        {
+          "name": "oyster",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source_line": "2 pounds oysters, (meat only), drained well"
+        },
+        {
+          "name": "soy_sauce",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup soy sauce"
+        },
+        {
+          "name": "pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "pepper to taste"
+        },
+        {
+          "name": "calamansi_juice",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup calamansi juice"
+        },
+        {
+          "name": "salt",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Adobong Talaba",
+      "ingredient_text_sha256": "ba568a1122be49e66d8f6ed83af55f8412f54795e37c517c86288e7da3e6661f"
+    },
+    {
+      "source_row": 30,
+      "id": "ds030",
+      "category": "lunch",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable",
+        "grain"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "patola",
+          "quantity": 3.0,
+          "unit": "piece",
+          "source_line": "3 medium patola"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic"
+        },
+        {
+          "name": "pork",
+          "quantity": 0.5,
+          "unit": "lb",
+          "source_line": "1/2 pound ground pork"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon fish sauce"
+        },
+        {
+          "name": "water",
+          "quantity": 2.0,
+          "unit": "cup",
+          "source_line": "2 cups water"
+        },
+        {
+          "name": "miswa",
+          "quantity": 2.0,
+          "unit": "oz",
+          "source_line": "2 ounces miswa noodles"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Miswa at Patola Soup",
+      "ingredient_text_sha256": "d12534d6a61f4f24b3ad572af6be944153f11c931b03d284e00385bc15cc9f4f"
+    },
+    {
+      "source_row": 31,
+      "id": "ds031",
+      "category": "dinner",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 6,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "pork",
+          "quantity": 6.0,
+          "unit": "piece",
+          "source_line": "6 center cut pork loin rib chops, bone-in and about 1/2-inch thick"
+        },
+        {
+          "name": "pepper",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "source_line": "1/4 teaspoon pepper"
+        },
+        {
+          "name": "soy_sauce",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup soy sauce"
+        },
+        {
+          "name": "calamansi_juice",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup calamansi juice"
+        },
+        {
+          "name": "garlic",
+          "quantity": 4.0,
+          "unit": "clove",
+          "source_line": "4 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "oil",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "canola oil"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Toyomansi Pork Chops",
+      "ingredient_text_sha256": "8da51e5aa0923c6dbdf89b63fe72d9623577982d0ab2e77ce246e37d0a081029"
+    },
+    {
+      "source_row": 32,
+      "id": "ds032",
+      "category": "lunch",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "mussel",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source_line": "2 pounds mussels"
+        },
+        {
+          "name": "oil",
+          "quantity": 4.0,
+          "unit": "tbsp",
+          "source_line": "4 tablespoons olive oil"
+        },
+        {
+          "name": "garlic",
+          "quantity": 1.0,
+          "unit": "head",
+          "source_line": "1 head garlic, peeled and minced"
+        },
+        {
+          "name": "chili",
+          "quantity": 6.0,
+          "unit": "piece",
+          "source_line": "6 Thai chili peppers, stemmed and minced"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and sliced thinly"
+        },
+        {
+          "name": "bell_pepper",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 bell pepper, cored, seeded, and cut into thin strips"
+        },
+        {
+          "name": "tomato_sauce",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup tomato sauce"
+        },
+        {
+          "name": "dry_sherry",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons dry sherry"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Spicy Tahong",
+      "ingredient_text_sha256": "4b6e16768b0167a9f366f5bfc477338da21cf76d5e5280eaa4bf03cc9f606ca3"
+    },
+    {
+      "source_row": 33,
+      "id": "ds033",
+      "category": "dinner",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and chopped"
+        },
+        {
+          "name": "ginger",
+          "quantity": 1.0,
+          "unit": "thumb",
+          "source_line": "1 thumb-size ginger, peeled and julienned"
+        },
+        {
+          "name": "garlic",
+          "quantity": 4.0,
+          "unit": "clove",
+          "source_line": "4 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon fish sauce"
+        },
+        {
+          "name": "coconut_milk",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1 can (13.5 ounces) coconut milk"
+        },
+        {
+          "name": "chili",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 Thai chili peppers or Finger chili peppers"
+        },
+        {
+          "name": "shrimp",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source_line": "1 pound large shrimps, tendrils trimmed"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ginataang Hipon",
+      "ingredient_text_sha256": "a632e7e1d5ed7936c368f9d199f6fbf89b787dda44237f6c8cced2d727134d8d"
+    },
+    {
+      "source_row": 34,
+      "id": "ds034",
+      "category": "lunch",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and sliced thinly"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "shrimp",
+          "quantity": 0.5,
+          "unit": "lb",
+          "source_line": "1/2 pound shrimp, peeled and deveined"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon fish sauce"
+        },
+        {
+          "name": "carrot",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 large carrot, peeled and cut thinly on a bias"
+        },
+        {
+          "name": "string_beans",
+          "quantity": 12.0,
+          "unit": "piece",
+          "source_line": "12 pieces green beans, ends trimmed and cut thinly on a bias"
+        },
+        {
+          "name": "bean_sprouts",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1 package (16 ounces or about 4 cups) bean sprouts"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and freshly-ground pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ginisang Togue",
+      "ingredient_text_sha256": "a4638298b9cadb3cface39f6128e8f01202a4752cbd15b78e91656269be10f3c"
+    },
+    {
+      "source_row": 35,
+      "id": "ds035",
+      "category": "dinner",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "water",
+          "quantity": 4.0,
+          "unit": "cup",
+          "source_line": "4 cups water"
+        },
+        {
+          "name": "beef",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon beef base or 1 piece beef bouillon"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and quartered"
+        },
+        {
+          "name": "pepper",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "source_line": "1/2 teaspoon peppercorns, crushed"
+        },
+        {
+          "name": "potato",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 large potato, peeled and cut into cubes"
+        },
+        {
+          "name": "string_beans",
+          "quantity": 8.0,
+          "unit": "piece",
+          "source_line": "8 green beans, ends trimmed"
+        },
+        {
+          "name": "corned_beef",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1 can (12 ounces) corned beef, chunky-style"
+        },
+        {
+          "name": "cabbage",
+          "quantity": 0.5,
+          "unit": "piece",
+          "source_line": "1/2 cabbage, quartered"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Corned Beef Nilaga",
+      "ingredient_text_sha256": "7bf5cad3ef28c4dfe8b349fcbf700ccef846366475efc4470bc6d7cfdaac7b94"
+    },
+    {
+      "source_row": 36,
+      "id": "ds036",
+      "category": "lunch",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "pork",
+          "quantity": 0.5,
+          "unit": "lb",
+          "source_line": "1/2 pound ground pork"
+        },
+        {
+          "name": "tomato",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 tomato, chopped"
+        },
+        {
+          "name": "water",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup water"
+        },
+        {
+          "name": "oyster_sauce",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon oyster sauce"
+        },
+        {
+          "name": "pechay",
+          "quantity": 4.0,
+          "unit": "piece",
+          "source_line": "4 pieces pechay, about 4 cups, ends trimmed and cut into thirds"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ginisang Pechay",
+      "ingredient_text_sha256": "76ae1dc97e0b0cb6d0fb3a4b6c655b037f64bb9bfabf8081014264f23b9cc308"
+    },
+    {
+      "source_row": 37,
+      "id": "ds037",
+      "category": "dinner",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 6,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion peeled and chopped, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "tomato",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 Roma tomatoes, chopped"
+        },
+        {
+          "name": "shrimp",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1/2 pound large shrimp, peeled, deveined and cut into 3 to 4 pieces"
+        },
+        {
+          "name": "water",
+          "quantity": 1.0,
+          "unit": "cup",
+          "source_line": "1 cup hot water"
+        },
+        {
+          "name": "oyster_sauce",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons oyster sauce"
+        },
+        {
+          "name": "chayote",
+          "quantity": 4.0,
+          "unit": "piece",
+          "source_line": "4 sayote, peeled, cored, quartered and sliced on a bias"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ginisang Sayote",
+      "ingredient_text_sha256": "a9f0e946c8a45ec27dc2091b082e052d0ff1c62aa2ea8c65a8c92c118bd81436"
+    },
+    {
+      "source_row": 38,
+      "id": "ds038",
+      "category": "lunch",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "shrimp",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source_line": "1 pound large shrimp"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        },
+        {
+          "name": "cornstarch",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup cornstarch"
+        },
+        {
+          "name": "egg",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 egg whites"
+        },
+        {
+          "name": "unresolved_cups_sweetened_shredded_coconut",
+          "quantity": 1.5,
+          "unit": "cup",
+          "source_line": "1 1/2 cups sweetened shredded coconut"
+        },
+        {
+          "name": "breadcrumbs",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup panko bread crumbs"
+        },
+        {
+          "name": "oil",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "canola oil"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Coconut Shrimp",
+      "ingredient_text_sha256": "c10142a747d19abf6bd5717664776e7ae4a7a2919fe03b3ca9eddd4081f17477"
+    },
+    {
+      "source_row": 39,
+      "id": "ds039",
+      "category": "dinner",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 6,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "chicken",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source_line": "1 pound boneless, skinless chicken thigh meat, cut into 1/2-inch pieces"
+        },
+        {
+          "name": "tomato",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 Roma tomatoes, chopped"
+        },
+        {
+          "name": "water",
+          "quantity": 1.5,
+          "unit": "cup",
+          "source_line": "1 1/2 cups water"
+        },
+        {
+          "name": "oyster_sauce",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons oyster sauce"
+        },
+        {
+          "name": "chayote",
+          "quantity": 4.0,
+          "unit": "piece",
+          "source_line": "4 sayote, peeled, cored, quartered and sliced on a bias"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ginisang Sayote with Chicken",
+      "ingredient_text_sha256": "d9ec73514453791021734179be6121cc5fb353fd11ba3082b380c9635e1eec12"
+    },
+    {
+      "source_row": 40,
+      "id": "ds040",
+      "category": "lunch",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "smelt",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source_line": "2 pounds small smelt fish"
+        },
+        {
+          "name": "wheat_flour",
+          "quantity": 0.75,
+          "unit": "cup",
+          "source_line": "3/4 cup flour"
+        },
+        {
+          "name": "cornstarch",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup cornstarch"
+        },
+        {
+          "name": "salt",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source_line": "1 teaspoon salt"
+        },
+        {
+          "name": "garlic",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "source_line": "1/4 teaspoon garlic powder"
+        },
+        {
+          "name": "pepper",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "source_line": "1/4 teaspoon pepper"
+        },
+        {
+          "name": "oil",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "canola oil"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Crispy Fried Smelt Fish",
+      "ingredient_text_sha256": "22e2350dc3e8c512229181be58ecbfd3054065afa6f5c5c8c6950fca188afd25"
+    },
+    {
+      "source_row": 41,
+      "id": "ds041",
+      "category": "dinner",
+      "estimated_php_per_serving": 45,
+      "batch_yield": 4,
+      "groups": [
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "bitter_gourd",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 large ampalaya"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "tomato",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 large Roma tomatoes, chopped"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon fish sauce"
+        },
+        {
+          "name": "tomato_sauce",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "2 cans (5.5 ounces each) sardines in tomato sauce"
+        },
+        {
+          "name": "water",
+          "quantity": 1.0,
+          "unit": "cup",
+          "source_line": "1 cup water"
+        },
+        {
+          "name": "sugar",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "source_line": "1/2 teaspoon sugar"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ginisang Ampalaya sa Sardinas",
+      "ingredient_text_sha256": "8eba9574ad2c29658a8bf8d56fe3b9c7f01dea4319aa79f6b5e6a3c1212e8a1e"
+    },
+    {
+      "source_row": 42,
+      "id": "ds042",
+      "category": "breakfast",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons canola oil"
+        },
+        {
+          "name": "potato",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 large potato, peeled and diced"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "corned_beef",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1 can (11.5  ounces) chunky-style corned beef"
+        },
+        {
+          "name": "water",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup water"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ginisang Corned Beef",
+      "ingredient_text_sha256": "75dfe5c3ee57fe44597ac6287667ba3004b0f022d7281e2efe71e64de4695304"
+    },
+    {
+      "source_row": 43,
+      "id": "ds043",
+      "category": "dinner",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 8,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "pork",
+          "quantity": 4.0,
+          "unit": "cup",
+          "source_line": "4 cups lechon kawali, chopped"
+        },
+        {
+          "name": "bell_pepper",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 medium red bell pepper, seeded, cored and diced"
+        },
+        {
+          "name": "bell_pepper",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 medium green bell pepper, seeded, cored and diced"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and diced"
+        },
+        {
+          "name": "chili",
+          "quantity": 5.0,
+          "unit": "piece",
+          "source_line": "5 Thai chili peppers, minced"
+        },
+        {
+          "name": "calamansi_juice",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup calamansi juice"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Crispy Sisig",
+      "ingredient_text_sha256": "d22fe6edad7b514765ad396b0ac99fcdcd211ee712cb4998b122d5033b5abff4"
+    },
+    {
+      "source_row": 44,
+      "id": "ds044",
+      "category": "lunch",
+      "estimated_php_per_serving": 80,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "salmon",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source_line": "2 pounds salmon belly, cut into serving pieces (or salmon fish heads, split into two)"
+        },
+        {
+          "name": "vinegar",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup vinegar"
+        },
+        {
+          "name": "water",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup water"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste."
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola  oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and sliced thinly"
+        },
+        {
+          "name": "garlic",
+          "quantity": 3.0,
+          "unit": "clove",
+          "source_line": "3 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "ginger",
+          "quantity": 1.0,
+          "unit": "thumb",
+          "source_line": "1 thumb-size ginger, peeled and julienned"
+        },
+        {
+          "name": "tomato",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 Roma tomatoes, chopped"
+        },
+        {
+          "name": "oyster_sauce",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons oyster sauce"
+        },
+        {
+          "name": "pechay",
+          "quantity": 1.0,
+          "unit": "bunch",
+          "source_line": "1 bunch pechay, ends trimmed and leaves separated"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ulo-Ulo Salmon",
+      "ingredient_text_sha256": "ed8a11b6343c2fd3d51681b42a1be0a1e806a65f5af7459900539d33bf7afe41"
+    },
+    {
+      "source_row": 45,
+      "id": "ds045",
+      "category": "breakfast",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 8,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 3.0,
+          "unit": "tbsp",
+          "source_line": "3 tablespoons canola oil"
+        },
+        {
+          "name": "potato",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 large potato, peeled and diced"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 small onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "corned_beef",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1 can (11.5 ounces) corned beef, chunky-style"
+        },
+        {
+          "name": "water",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup water"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        },
+        {
+          "name": "peas",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup frozen sweet peas, thawed"
+        },
+        {
+          "name": "egg",
+          "quantity": 8.0,
+          "unit": "piece",
+          "source_line": "8 eggs, beaten"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Corned Beef Frittata",
+      "ingredient_text_sha256": "f247702ca5da9c55e94ee0fd1518a46b1de1030885830d18acabdff0c7e147b2"
+    },
+    {
+      "source_row": 47,
+      "id": "ds047",
+      "category": "dinner",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 6,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon olive oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 6.0,
+          "unit": "clove",
+          "source_line": "6 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "chicken",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "3 pounds (about 6 to 8 pieces) chicken thighs, bone-in, skin-on"
+        },
+        {
+          "name": "vinegar",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup vinegar"
+        },
+        {
+          "name": "soy_sauce",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup soy sauce"
+        },
+        {
+          "name": "bay_leaf",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 bay leaves"
+        },
+        {
+          "name": "pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "pinch red pepper flakes"
+        },
+        {
+          "name": "brown_sugar",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source_line": "1 teaspoon brown sugar"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and freshly cracked pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Instant Pot Chicken Adobo",
+      "ingredient_text_sha256": "2ab158bd6ab783fe00deade4de1160b1ee2a6014abae645597006b5755365613"
+    },
+    {
+      "source_row": 48,
+      "id": "ds048",
+      "category": "lunch",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "salay_salay",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "2 pounds (about 12 pieces) salay-salay fish, cleaned and gutted"
+        },
+        {
+          "name": "tamarind_mix",
+          "quantity": 2.0,
+          "unit": "tbsp",
+          "source_line": "2 tablespoons tamarind powder"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        },
+        {
+          "name": "onion",
+          "quantity": 3.0,
+          "unit": "piece",
+          "source_line": "3 shallots, peeled and finely chopped"
+        },
+        {
+          "name": "ginger",
+          "quantity": 1.0,
+          "unit": "thumb",
+          "source_line": "1 thumb-size ginger, peeled and julienned"
+        },
+        {
+          "name": "garlic",
+          "quantity": 3.0,
+          "unit": "clove",
+          "source_line": "3 cloves garlic"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tsp",
+          "source_line": "1 teaspoon canola oil"
+        },
+        {
+          "name": "water",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup water"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Banana-Wrapped Salay-Salay Fish",
+      "ingredient_text_sha256": "b6ee55d6694681cdb48e0c28eaa4a4cf1ca97d48163573b4482d8f7ec8a4ee41"
+    },
+    {
+      "source_row": 49,
+      "id": "ds049",
+      "category": "dinner",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 6,
+      "groups": [
+        "protein",
+        "grain"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "spaghetti",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1 package (16 ounces) uncooked spaghetti"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "corned_beef",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1 can (15 ounces) corned beef"
+        },
+        {
+          "name": "spaghetti_sauce",
+          "quantity": 2.0,
+          "unit": "cup",
+          "source_line": "2 cups sweet-style spaghetti sauce"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        },
+        {
+          "name": "quickmelt_cheese",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup quick melt cheese, shredded"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Corned Beef Spaghetti",
+      "ingredient_text_sha256": "0968fbc0ad2929e7ad8d98cadb400d04106851183345914061ced3aa547ad66b"
+    },
+    {
+      "source_row": 50,
+      "id": "ds050",
+      "category": "lunch",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein",
+        "vegetable",
+        "grain"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "bottle_gourd",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 medium upo"
+        },
+        {
+          "name": "oil",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon canola oil"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 small onion, peeled and sliced thinly"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "chicken",
+          "quantity": 0.5,
+          "unit": "lb",
+          "source_line": "1/2 pound boneless chicken thigh meat, diced"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon fish sauce"
+        },
+        {
+          "name": "water",
+          "quantity": 4.0,
+          "unit": "cup",
+          "source_line": "4 cups water"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        },
+        {
+          "name": "sotanghon",
+          "quantity": 2.0,
+          "unit": "oz",
+          "source_line": "2 ounces sotanghon (cellophane noodles)"
+        },
+        {
+          "name": "garlic",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "fried garlic bits, optional"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Sotanghon at Upo Soup",
+      "ingredient_text_sha256": "8165df7c3c90d697ad6e2c49ed9f06d3d872c31e82f24d52cd54084cbc9dda0e"
+    },
+    {
+      "source_row": 51,
+      "id": "ds051",
+      "category": "dinner",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 6,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "canola oil"
+        },
+        {
+          "name": "egg",
+          "quantity": 5.0,
+          "unit": "piece",
+          "source_line": "5 large eggplants, stems removed and cut into 1-inch pieces"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 2.0,
+          "unit": "clove",
+          "source_line": "2 cloves garlic, peeled and minced"
+        },
+        {
+          "name": "pork",
+          "quantity": 1.0,
+          "unit": "lb",
+          "source_line": "1 pound pork belly, cut into 1/2-inch strips"
+        },
+        {
+          "name": "fish_sauce",
+          "quantity": 1.0,
+          "unit": "tbsp",
+          "source_line": "1 tablespoon fish sauce"
+        },
+        {
+          "name": "coconut_cream",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "1 can (13.5 ounces) coconut cream (kakang gata)"
+        },
+        {
+          "name": "water",
+          "quantity": 1.0,
+          "unit": "cup",
+          "source_line": "1 cup water"
+        },
+        {
+          "name": "chili",
+          "quantity": 3.0,
+          "unit": "piece",
+          "source_line": "3 Thai chili peppers, stemmed and minced"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Ginataang Talong",
+      "ingredient_text_sha256": "2cdbed0dffb3d4f1cdbda2ceccb4ea563cbc88ac3e288eaf689b821d68ed05d2"
+    },
+    {
+      "source_row": 52,
+      "id": "ds052",
+      "category": "breakfast",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 6,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "oil",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup canola oil"
+        },
+        {
+          "name": "potato",
+          "quantity": 2.0,
+          "unit": "piece",
+          "source_line": "2 medium potatoes, peeled and cut into cubes"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 small onion, peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "quantity": 5.0,
+          "unit": "clove",
+          "source_line": "5 cloves garlic, peeled and chopped"
+        },
+        {
+          "name": "vinegar",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup vinegar"
+        },
+        {
+          "name": "soy_sauce",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup soy sauce"
+        },
+        {
+          "name": "water",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup water"
+        },
+        {
+          "name": "salt_pepper",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "salt and pepper to taste"
+        },
+        {
+          "name": "egg",
+          "quantity": 6.0,
+          "unit": "piece",
+          "source_line": "6 hardboiled eggs, peeled"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Adobong Itlog",
+      "ingredient_text_sha256": "3b6fab40af606441c5d680683b5f25f02ccfa63a78c4025b096f894efc210dec"
+    },
+    {
+      "source_row": 53,
+      "id": "ds053",
+      "category": "dinner",
+      "estimated_php_per_serving": 65,
+      "batch_yield": 4,
+      "groups": [
+        "protein"
+      ],
+      "batch_ingredients": [
+        {
+          "name": "chicken_liver",
+          "quantity": 2.0,
+          "unit": "lb",
+          "source_line": "2 pounds chicken liver, cut into halves"
+        },
+        {
+          "name": "wheat_flour",
+          "quantity": 0.75,
+          "unit": "cup",
+          "source_line": "3/4 cup flour"
+        },
+        {
+          "name": "cornstarch",
+          "quantity": 0.25,
+          "unit": "cup",
+          "source_line": "1/4 cup cornstarch"
+        },
+        {
+          "name": "salt",
+          "quantity": 2.0,
+          "unit": "tsp",
+          "source_line": "2 teaspoons salt"
+        },
+        {
+          "name": "pepper",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "source_line": "1/4 teaspoon pepper"
+        },
+        {
+          "name": "oil",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "canola oil"
+        },
+        {
+          "name": "lemon",
+          "quantity": null,
+          "unit": "unspecified",
+          "source_line": "2 lemons, juiced (about 1/2 cup juice)"
+        },
+        {
+          "name": "soy_sauce",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup soy sauce"
+        },
+        {
+          "name": "water",
+          "quantity": 0.5,
+          "unit": "cup",
+          "source_line": "1/2 cup water"
+        },
+        {
+          "name": "onion",
+          "quantity": 1.0,
+          "unit": "piece",
+          "source_line": "1 small onion, peeled and sliced thinly into rings"
+        },
+        {
+          "name": "garlic",
+          "quantity": 1.0,
+          "unit": "head",
+          "source_line": "1 head garlic, peeled and minced"
+        }
+      ],
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "screening_unreviewed": true,
+      "price_basis": "project demonstration estimate; not supplied by dataset",
+      "expected_name": "Crispy Chicken Livers a la Bistek",
+      "ingredient_text_sha256": "66cd9ac377e941512e35f677e590d0c2c257e9adbcd3151efbab311d4f6fd065"
+    }
+  ]
+}

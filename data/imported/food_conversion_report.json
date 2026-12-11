@@ -1,0 +1,675 @@
+{
+  "source": "https://huggingface.co/datasets/joackimagno/filtered-filipino-recipes",
+  "sha256": "196b2698bbb5c914a2ba1421729fc56567867db1d0fef62e9e1539b860774293",
+  "source_records": 141,
+  "activated_records": 62,
+  "pending_records": 79,
+  "license_status": "No declared dataset license found; no source instructions or descriptions copied into active facts.",
+  "records": [
+    {
+      "id": "ds046",
+      "source_row": 46,
+      "name": "Paksiw na Bangus",
+      "conversion_notes": [
+        "The source says 4 garlic; normalized to 4 cloves.",
+        "Canola oil is represented by the existing oil ingredient."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds079",
+      "source_row": 79,
+      "name": "Basic Tortang Talong Recipe",
+      "conversion_notes": [
+        "Cooking oil is modeled as plain canola oil for this demonstration adaptation."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds082",
+      "source_row": 82,
+      "name": "Upo Guisado Recipe",
+      "conversion_notes": [
+        "Small bottle gourd and medium vegetables retain piece units; sizes are not converted to grams.",
+        "Cooking oil is modeled as plain canola oil for this demonstration adaptation."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds095",
+      "source_row": 95,
+      "name": "Tulapho Recipe (Crispy Fried Pork)",
+      "conversion_notes": [],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds101",
+      "source_row": 101,
+      "name": "Ginataang Mais at Monggo",
+      "conversion_notes": [
+        "Optional quantified salt retained. Coconut milk is modeled as pure coconut milk, not dairy milk."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds125",
+      "source_row": 125,
+      "name": "Filipino Avocado Shake Recipe",
+      "conversion_notes": [
+        "One large avocado retained as a piece rather than selecting a gram value from the source range.",
+        "Dataset yield is 2 glasses; each glass is treated as one serving."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds129",
+      "source_row": 129,
+      "name": "Filipino Mango Shake Recipe",
+      "conversion_notes": [
+        "The dataset yield is one 16 oz serving; source ingredient quantities retained without assuming a corrected yield."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds133",
+      "source_row": 133,
+      "name": "Inday Inday Recipe (Ilonggo Rice Cake)",
+      "conversion_notes": [
+        "The source text 11/2 cups is interpreted as 1 1/2 cups.",
+        "Source yield is 12 pieces; each piece is treated as one serving."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds083",
+      "source_row": 83,
+      "name": "Baked Tahong with Butter Cheese and Roasted Garlic Recipe",
+      "conversion_notes": [
+        "Selected cheddar from the source alternative quickmelt or cheddar.",
+        "Cooking oil modeled as plain canola oil."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds128",
+      "source_row": 128,
+      "name": "Filipino Coconut Macaroons",
+      "conversion_notes": [
+        "Source yield 24 pieces; each piece is one snack serving."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds001",
+      "source_row": 1,
+      "name": "Ginisang Repolyo with Eggs",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds002",
+      "source_row": 2,
+      "name": "Chayote and Egg Stir-fry",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds003",
+      "source_row": 3,
+      "name": "Tilapia in Black Bean Garlic Sauce",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds004",
+      "source_row": 4,
+      "name": "Kultyas",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds005",
+      "source_row": 5,
+      "name": "Salt and Pepper Pork Chops",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds006",
+      "source_row": 6,
+      "name": "Salt and Pepper Shrimp",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds007",
+      "source_row": 7,
+      "name": "Beef Tapa",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds008",
+      "source_row": 8,
+      "name": "Shrimp with Oyster Sauce",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds009",
+      "source_row": 9,
+      "name": "Ampalaya con Carne",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds010",
+      "source_row": 10,
+      "name": "Sinabawang Tahong",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds011",
+      "source_row": 11,
+      "name": "Pinais na Hipon",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds012",
+      "source_row": 12,
+      "name": "Pinangat na Pompano",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds013",
+      "source_row": 13,
+      "name": "Filipino Beef Tapa",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds014",
+      "source_row": 14,
+      "name": "Chicken Tapa",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds015",
+      "source_row": 15,
+      "name": "Adobong Sitaw with Pork",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds016",
+      "source_row": 16,
+      "name": "Beef Salpicao",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds017",
+      "source_row": 17,
+      "name": "Tinolang Palaka",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds018",
+      "source_row": 18,
+      "name": "Dinengdeng na Saluyot at Labong",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds019",
+      "source_row": 19,
+      "name": "Halabos na Hipon",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds020",
+      "source_row": 20,
+      "name": "Adobong Kangkong",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds021",
+      "source_row": 21,
+      "name": "Tinolang Manok sa Upo",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds022",
+      "source_row": 22,
+      "name": "Cardillong Isda",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds023",
+      "source_row": 23,
+      "name": "Ginisang Ampalaya at Hipon",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds024",
+      "source_row": 24,
+      "name": "Ginisang Upo at Hipon",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds025",
+      "source_row": 25,
+      "name": "Salted Eggs Shrimp",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds026",
+      "source_row": 26,
+      "name": "Chop Suey with Tofu and Shitake Mushrooms",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds027",
+      "source_row": 27,
+      "name": "Green Bean and Shrimp Stir-fry",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds028",
+      "source_row": 28,
+      "name": "Ginisang Pusit",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds029",
+      "source_row": 29,
+      "name": "Adobong Talaba",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds030",
+      "source_row": 30,
+      "name": "Miswa at Patola Soup",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds031",
+      "source_row": 31,
+      "name": "Toyomansi Pork Chops",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds032",
+      "source_row": 32,
+      "name": "Spicy Tahong",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds033",
+      "source_row": 33,
+      "name": "Ginataang Hipon",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds034",
+      "source_row": 34,
+      "name": "Ginisang Togue",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds035",
+      "source_row": 35,
+      "name": "Corned Beef Nilaga",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds036",
+      "source_row": 36,
+      "name": "Ginisang Pechay",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds037",
+      "source_row": 37,
+      "name": "Ginisang Sayote",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds038",
+      "source_row": 38,
+      "name": "Coconut Shrimp",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds039",
+      "source_row": 39,
+      "name": "Ginisang Sayote with Chicken",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds040",
+      "source_row": 40,
+      "name": "Crispy Fried Smelt Fish",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds041",
+      "source_row": 41,
+      "name": "Ginisang Ampalaya sa Sardinas",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds042",
+      "source_row": 42,
+      "name": "Ginisang Corned Beef",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds043",
+      "source_row": 43,
+      "name": "Crispy Sisig",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds044",
+      "source_row": 44,
+      "name": "Ulo-Ulo Salmon",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds045",
+      "source_row": 45,
+      "name": "Corned Beef Frittata",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds047",
+      "source_row": 47,
+      "name": "Instant Pot Chicken Adobo",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds048",
+      "source_row": 48,
+      "name": "Banana-Wrapped Salay-Salay Fish",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds049",
+      "source_row": 49,
+      "name": "Corned Beef Spaghetti",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds050",
+      "source_row": 50,
+      "name": "Sotanghon at Upo Soup",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds051",
+      "source_row": 51,
+      "name": "Ginataang Talong",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds052",
+      "source_row": 52,
+      "name": "Adobong Itlog",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    },
+    {
+      "id": "ds053",
+      "source_row": 53,
+      "name": "Crispy Chicken Livers a la Bistek",
+      "conversion_notes": [
+        "Unspecified source quantities stay unknown, not zero or one.",
+        "Category and price are project demonstration assignments, not supplied by dataset.",
+        "Unreviewed compound components block all declared-allergy requests."
+      ],
+      "price_basis": "project demonstration estimate; not supplied by dataset"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+[
+  {
+    "category": "none",
+    "terms": [
+      "none",
+      "allergens-free",
+      "without allergens",
+      "without",
+      "n",
+      "no",
+      "no allergens",
+      "0"
+    ]
+  },
+  {
+    "category": "gluten",
+    "terms": [
+      "gluten",
+      "cereals containing gluten",
+      "other cereals containing gluten",
+      "barley",
+      "barley malt flour",
+      "malted barley",
+      "malted barley extract",
+      "malted barley flour",
+      "kamut",
+      "rye",
+      "rye flour",
+      "spelt",
+      "speltflour",
+      "wheat",
+      "wheat flour",
+      "wheatflour",
+      "wheat semolina",
+      "oats",
+      "oat fiber"
+    ]
+  },
+  {
+    "category": "crustaceans",
+    "terms": [
+      "crustaceans",
+      "crab",
+      "lobster",
+      "crayfish",
+      "prawn",
+      "shrimp"
+    ]
+  },
+  {
+    "category": "eggs",
+    "terms": [
+      "eggs",
+      "egg",
+      "barn egg",
+      "egg whites",
+      "egg white",
+      "egg yolks",
+      "egg yolk",
+      "whole eggs",
+      "whole egg"
+    ]
+  },
+  {
+    "category": "fish",
+    "terms": [
+      "fish",
+      "fishes",
+      "cod",
+      "mackerel",
+      "flounder",
+      "halibut",
+      "turbot",
+      "haddock",
+      "salmon",
+      "sole",
+      "trout",
+      "tuna",
+      "sardine",
+      "sardines"
+    ]
+  },
+  {
+    "category": "red caviar",
+    "terms": [
+      "red caviar"
+    ]
+  },
+  {
+    "category": "orange",
+    "terms": [
+      "orange"
+    ]
+  },
+  {
+    "category": "kiwi",
+    "terms": [
+      "kiwi"
+    ]
+  },
+  {
+    "category": "banana",
+    "terms": [
+      "banana"
+    ]
+  },
+  {
+    "category": "peach",
+    "terms": [
+      "peach"
+    ]
+  },
+  {
+    "category": "apple",
+    "terms": [
+      "apple"
+    ]
+  },
+  {
+    "category": "beef",
+    "terms": [
+      "beef"
+    ]
+  },
+  {
+    "category": "pork",
+    "terms": [
+      "pork"
+    ]
+  },
+  {
+    "category": "chicken",
+    "terms": [
+      "chicken"
+    ]
+  },
+  {
+    "category": "yamaimo",
+    "terms": [
+      "yamaimo"
+    ]
+  },
+  {
+    "category": "gelatin",
+    "terms": [
+      "gelatin"
+    ]
+  },
+  {
+    "category": "matsutake",
+    "terms": [
+      "matsutake"
+    ]
+  },
+  {
+    "category": "peanuts",
+    "terms": [
+      "peanuts",
+      "peanut",
+      "arachis hypogaea",
+      "groundnut",
+      "groundnuts"
+    ]
+  },
+  {
+    "category": "soybeans",
+    "terms": [
+      "soybeans",
+      "soya",
+      "soja",
+      "soia",
+      "soy",
+      "soya bean",
+      "soy flour",
+      "soya flour",
+      "soy lecithin",
+      "soy lecithins",
+      "soya lecithin",
+      "soya lecithins",
+      "soy lecithines",
+      "soy protein isolate",
+      "soya products",
+      "black soy bean",
+      "soy bean oil"
+    ]
+  },
+  {
+    "category": "milk",
+    "terms": [
+      "milk",
+      "lactose",
+      "whey",
+      "dairy",
+      "butter",
+      "buttermilk",
+      "cream",
+      "yogurt",
+      "cheese",
+      "yoghurt",
+      "parmigiano reggiano",
+      "grana padano",
+      "milk chocolate coating",
+      "milk powder",
+      "milk protein"
+    ]
+  },
+  {
+    "category": "nuts",
+    "terms": [
+      "nuts",
+      "almonds",
+      "hazelnuts",
+      "walnuts",
+      "cashews",
+      "cashew",
+      "pecan nuts",
+      "pecan",
+      "Brazil nuts",
+      "pistachio nuts",
+      "pistachio",
+      "macadamia",
+      "Macadamia nuts",
+      "Queensland nuts",
+      "tree nuts",
+      "treenuts",
+      "other nuts",
+      "other tree nuts"
+    ]
+  },
+  {
+    "category": "celery",
+    "terms": [
+      "celery",
+      "celeriac"
+    ]
+  },
+  {
+    "category": "mustard",
+    "terms": [
+      "mustard",
+      "brassica"
+    ]
+  },
+  {
+    "category": "sesame seeds",
+    "terms": [
+      "sesame seeds",
+      "sesame"
+    ]
+  },
+  {
+    "category": "sulphur dioxide and sulphites",
+    "terms": [
+      "sulphur dioxide and sulphites",
+      "sulphur dioxide",
+      "sulphites",
+      "sulfites"
+    ]
+  },
+  {
+    "category": "lupin",
+    "terms": [
+      "lupin",
+      "lupine"
+    ]
+  },
+  {
+    "category": "molluscs",
+    "terms": [
+      "molluscs",
+      "mollusc",
+      "mollusks",
+      "mollusk",
+      "squid",
+      "cuttlefish",
+      "oysters",
+      "oyster",
+      "mussels",
+      "mussel",
+      "clams",
+      "clam",
+      "scallops",
+      "scallop"
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "tool": "Built-in image_gen",
+  "images": [
+    {
+      "id": "ds046",
+      "prompt": "Use case: photorealistic-natural. Generate a square illustrative food photograph for a Filipino mobile meal-planner app: Paksiw na Bangus. Show a whole cooked milkfish cut into pieces with eggplant wedges, onion, garlic, ginger and green finger chilies in a clear vinegar broth. Centered whole serving, clean white plate or glass as appropriate, warm neutral wooden tabletop, soft natural light, three-quarter overhead angle, appetizing realistic food texture. No text, logos, hands, extra side dishes or unlisted toppings. Match a clean cohesive food catalog style."
+    },
+    {
+      "id": "ds079",
+      "prompt": "Use case: photorealistic-natural. Generate a square illustrative food photograph for a Filipino mobile meal-planner app: Basic Tortang Talong. Show a Filipino flattened whole cooked eggplant coated in golden cooked egg, a modest eggplant omelet, without rice or toppings. Centered whole serving, clean white plate or glass as appropriate, warm neutral wooden tabletop, soft natural light, three-quarter overhead angle, appetizing realistic food texture. No text, logos, hands, extra side dishes or unlisted toppings. Match a clean cohesive food catalog style."
+    },
+    {
+      "id": "ds082",
+      "prompt": "Use case: photorealistic-natural. Generate a square illustrative food photograph for a Filipino mobile meal-planner app: Upo Guisado. Show cooked pale green bottle gourd pieces, small pork belly pieces, red tomato, onion and garlic, no rice. Centered whole serving, clean white plate or glass as appropriate, warm neutral wooden tabletop, soft natural light, three-quarter overhead angle, appetizing realistic food texture. No text, logos, hands, extra side dishes or unlisted toppings. Match a clean cohesive food catalog style."
+    },
+    {
+      "id": "ds095",
+      "prompt": "Use case: photorealistic-natural. Generate a square illustrative food photograph for a Filipino mobile meal-planner app: Tulapho. Show crispy golden brown pork belly cubes with bay leaves, no rice or garnish. Centered whole serving, clean white plate or glass as appropriate, warm neutral wooden tabletop, soft natural light, three-quarter overhead angle, appetizing realistic food texture. No text, logos, hands, extra side dishes or unlisted toppings. Match a clean cohesive food catalog style."
+    },
+    {
+      "id": "ds101",
+      "prompt": "Use case: photorealistic-natural. Generate a square illustrative food photograph for a Filipino mobile meal-planner app: Ginataang Mais at Monggo. Show a small bowl of creamy white coconut milk rice porridge with yellow sweet corn and cooked mung beans. Centered whole serving, clean white plate or glass as appropriate, warm neutral wooden tabletop, soft natural light, three-quarter overhead angle, appetizing realistic food texture. No text, logos, hands, extra side dishes or unlisted toppings. Match a clean cohesive food catalog style."
+    },
+    {
+      "id": "ds125",
+      "prompt": "Use case: photorealistic-natural. Generate a square illustrative food photograph for a Filipino mobile meal-planner app: Filipino Avocado Shake. Show one glass of pale green avocado smoothie made with milk, ice and honey, no toppings, no fruit beside it. Centered whole serving, clean white plate or glass as appropriate, warm neutral wooden tabletop, soft natural light, three-quarter overhead angle, appetizing realistic food texture. No text, logos, hands, extra side dishes or unlisted toppings. Match a clean cohesive food catalog style."
+    },
+    {
+      "id": "ds129",
+      "prompt": "Use case: photorealistic-natural. Generate a square illustrative food photograph for a Filipino mobile meal-planner app: Filipino Mango Shake. Show one glass of golden mango smoothie made with mango, water, honey and crushed ice, no toppings. Centered whole serving, clean white plate or glass as appropriate, warm neutral wooden tabletop, soft natural light, three-quarter overhead angle, appetizing realistic food texture. No text, logos, hands, extra side dishes or unlisted toppings. Match a clean cohesive food catalog style."
+    },
+    {
+      "id": "ds133",
+      "prompt": "Use case: photorealistic-natural. Generate a square illustrative food photograph for a Filipino mobile meal-planner app: Inday Inday Ilonggo Rice Cake. Show a small plate with white glutinous rice flour cakes, young coconut strips and a little brown sugar coconut sauce, no garnish. Centered whole serving, clean white plate or glass as appropriate, warm neutral wooden tabletop, soft natural light, three-quarter overhead angle, appetizing realistic food texture. No text, logos, hands, extra side dishes or unlisted toppings. Match a clean cohesive food catalog style."
+    }
+  ]
+}

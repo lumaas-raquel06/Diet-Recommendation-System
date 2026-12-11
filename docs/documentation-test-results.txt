@@ -1,0 +1,119 @@
+﻿swipl.exe : % [1/95] diet_system:dataset_counts ................. passed (0.003 sec)
+At line:3 char:1
++ & 'C:\Program Files\swipl\bin\swipl.exe' -q -s tests/prolog_tests.pl  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (% [1/95] diet_s...sed (0.003 sec):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+% [2/95] diet_system:unique_ids ..................... passed (0.000 sec)
+% [3/95] diet_system:all_recipes_complete ........... passed (0.001 sec)
+% [4/95] diet_system:successful_budget .............. passed (0.001 sec)
+% [5/95] diet_system:allergy_exclusion .............. passed (0.000 sec)
+% [6/95] diet_system:sauce_allergen ................. passed (0.000 sec)
+% [7/95] diet_system:combined_constraints ........... passed (0.000 sec)
+% [8/95] diet_system:alternatives ................... passed (0.000 sec)
+% [9/95] diet_system:varie..espects_constraints ..... passed (0.040 sec)
+% [10/95] diet_system:varie..rs_distinct_recipes .... passed (0.071 sec)
+% [11/95] diet_system:varie..e_different_recipes .... passed (0.024 sec)
+% [12/95] diet_system:varied_insufficient_budget .... passed (0.003 sec)
+% [13/95] diet_system:insufficient_budget ........... passed (0.001 sec)
+% [14/95] diet_system:invalid_budget ................ passed (0.000 sec)
+% [15/95] diet_system:unsupported_allergen .......... passed (0.000 sec)
+% [16/95] diet_system:incomplete_information ........ passed (0.000 sec)
+% [17/95] diet_system:incomplete_ingredient ......... passed (0.000 sec)
+% [18/95] diet_system:unsupported_screening ......... passed (0.000 sec)
+% [19/95] diet_system:weekly ........................ passed (0.049 sec)
+% [20/95] diet_system:weekly_insufficient ........... passed (0.003 sec)
+% [21/95] diet_system:servings ...................... passed (0.000 sec)
+% [22/95] diet_system:grocery_consolidation ..
+Warning: [Thread main] c:/diet-recommendation-system/tests/prolog_tests.pl:32:
+Warning: [Thread main]     test diet_system:grocery_consolidation: Test succeeded with choicepoint
+% [23/95] diet_system:grocery_unknown_id ............ passed (0.000 sec)
+% [24/95] diet_system:explanation ................... passed (0.001 sec)
+% [25/95] diet_system:specific_food_options ......... passed (0.000 sec)
+% [26/95] diet_system:speci..ish_unknown_species .... passed (0.000 sec)
+% [27/95] diet_system:speci..fish_allows_chicken ..
+Warning: [Thread main] c:/diet-recommendation-system/tests/prolog_tests.pl:37:
+Warning: [Thread main]     test diet_system:specific_fish_allows_chicken: Test succeeded with choicepoint
+% [28/95] diet_system:speci.._not_whole_category .... passed (0.000 sec)
+% [29/95] diet_system:speci..etains_legacy_group .... passed (0.000 sec)
+% [30/95] diet_system:specific_allergy_plan ......... passed (0.000 sec)
+% [31/95] diet_system:fish_species_not_siblings ..... passed (0.000 sec)
+% [32/95] diet_system:imported_banana_exclusion ..... passed (0.000 sec)
+% [33/95] diet_system:imported_chicken_exclusion .... passed (0.000 sec)
+% [34/95] diet_system:impor..a_allows_other_food ..
+Warning: [Thread main] c:/diet-recommendation-system/tests/prolog_tests.pl:44:
+Warning: [Thread main]     test diet_system:imported_banana_allows_other_food: Test succeeded with choicepoint
+% [35/95] diet_system:impor..ergy_recommendation .... passed (0.000 sec)
+% [36/95] diet_system:imported_mustard_supported .... passed (0.000 sec)
+% [37/95] diet_system:veget.._daily_two_servings ..
+Warning: [Thread main] c:/diet-recommendation-system/tests/prolog_tests.pl:47:
+Warning: [Thread main]     test diet_system:vegetable_daily_two_servings: Test succeeded with choicepoint
+% [38/95] diet_system:veget..k_has_snack_variety .... passed (0.023 sec)
+% [39/95] diet_system:origi..dget_still_enforced .... passed (0.027 sec)
+% [40/95] diet_system:veget..ve_distinct_recipes .... passed (0.000 sec)
+% [41/95] diet_system:new_egg_allergy ............... passed (0.000 sec)
+% [42/95] diet_system:new_soy_allergy ............... passed (0.000 sec)
+% [43/95] diet_system:new_chicken_allergy ........... passed (0.000 sec)
+% [44/95] diet_system:tight..kly_budget_finishes .... passed (0.086 sec)
+% [45/95] diet_system:tight_weekly_alternatives ..... passed (0.040 sec)
+% [46/95] diet_system:weekl..ow_minimum_finishes .... passed (0.002 sec)
+% [47/95] diet_system:dataset_recipes_loaded ........ passed (0.000 sec)
+% [48/95] diet_system:dataset_egg_exclusion ......... passed (0.000 sec)
+% [49/95] diet_system:dataset_soy_exclusion ......... passed (0.000 sec)
+% [50/95] diet_system:dataset_wheat_exclusion ....... passed (0.000 sec)
+% [51/95] diet_system:datas..ific_fish_exclusion .... passed (0.000 sec)
+% [52/95] diet_system:datas..ic_fish_not_sibling ..
+Warning: [Thread main] c:/diet-recommendation-system/tests/prolog_tests.pl:62:
+Warning: [Thread main]     test diet_system:dataset_specific_fish_not_sibling: Test succeeded with choicepoint
+% [53/95] diet_system:dataset_dairy_exclusion ....... passed (0.000 sec)
+% [54/95] diet_system:coconut_milk_not_dairy ..
+Warning: [Thread main] c:/diet-recommendation-system/tests/prolog_tests.pl:64:
+Warning: [Thread main]     test diet_system:coconut_milk_not_dairy: Test succeeded with choicepoint
+% [55/95] diet_system:dataset_pork_exclusion ........ passed (0.000 sec)
+% [56/95] diet_system:dataset_grocery_scaling ....... passed (0.000 sec)
+% [57/95] diet_system:dataset_eligible ..
+Warning: [Thread main] c:/diet-recommendation-system/tests/prolog_tests.pl:67:
+Warning: [Thread main]     test diet_system:dataset_eligible: Test succeeded with choicepoint
+% [58/95] diet_system:imported_mussel_exclusion ..... passed (0.000 sec)
+% [59/95] diet_system:imported_cheese_exclusion ..... passed (0.000 sec)
+% [60/95] diet_system:impor..aroon_egg_exclusion .... passed (0.000 sec)
+% [61/95] diet_system:impor..roon_milk_exclusion .... passed (0.000 sec)
+% [62/95] diet_system:imported_macaroon_grocery ..... passed (0.000 sec)
+% [63/95] diet_system:expanded_record_no_allergy ..
+Warning: [Thread main] c:/diet-recommendation-system/tests/prolog_tests.pl:73:
+Warning: [Thread main]     test diet_system:expanded_record_no_allergy: Test succeeded with choicepoint
+% [64/95] diet_system:unrev..ejected_for_allergy .... passed (0.000 sec)
+% [65/95] diet_system:sourc.._quantity_preserved .... passed (0.000 sec)
+% [66/95] diet_system:unknown_grocery_quantity ...... passed (0.000 sec)
+% [67/95] diet_system:expanded_unique_recipes ....... passed (0.000 sec)
+% [68/95] diet_system:all_n..ut_declared_allergy .... passed (0.002 sec)
+% [69/95] diet_system:all_u..or_declared_allergy .... passed (0.001 sec)
+% [70/95] diet_system:unkno..ntity_never_numeric .... passed (0.000 sec)
+% [71/95] diet_system:expan..meal_in_actual_plan .... passed (0.000 sec)
+% [72/95] api:health ................................ passed (0.364 sec)
+% [73/95] api:meal_list ............................. passed (0.023 sec)
+% [74/95] api:bad_category .......................... passed (0.004 sec)
+% [75/95] api:meal_detail ........................... passed (0.003 sec)
+% [76/95] api:dataset_meal_detail ................... passed (0.003 sec)
+% [77/95] api:dataset_grocery_endpoint .............. passed (0.013 sec)
+% [78/95] api:expanded_count ........................ passed (0.129 sec)
+% [79/95] api:unknown_quantity_json ................. passed (0.003 sec)
+% [80/95] api:unreviewed_screening_marker ........... passed (0.002 sec)
+% [81/95] api:unknown_quantity_grocery_json ..
+Warning: [Thread main] c:/diet-recommendation-system/tests/api_tests.pl:24:
+Warning: [Thread main]     test api:unknown_quantity_grocery_json: Test succeeded with choicepoint
+% [82/95] api:missing_meal .......................... passed (0.003 sec)
+% [83/95] api:missing_parameter ..................... passed (0.002 sec)
+% [84/95] api:daily_plan ............................ passed (0.016 sec)
+% [85/95] api:daily_plan_uses_previous .............. passed (0.017 sec)
+% [86/95] api:daily_plan_re..ts_unknown_previous .... passed (0.003 sec)
+% [87/95] api:weekly_plan ........................... passed (0.117 sec)
+% [88/95] api:no_match .............................. passed (0.015 sec)
+% [89/95] api:unsupported_allergen .................. passed (0.014 sec)
+% [90/95] api:alternative ........................... passed (0.009 sec)
+% [91/95] api:varied_alternative .................... passed (0.042 sec)
+% [92/95] api:grocery ............................... passed (0.007 sec)
+% [93/95] api:grocery_invalid ....................... passed (0.003 sec)
+% [94/95] api:wrong_method .......................... passed (0.002 sec)
+% [95/95] api:malformed_json ........................ passed (0.002 sec)
